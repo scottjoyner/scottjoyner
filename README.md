@@ -1,63 +1,97 @@
+# Scott Joyner
 
-<h1 align="center">Hi 👋, I'm Scott Joyner</h1>
-<h3 align="center">An Software Developer with a Passion for Graph Databases, AI, and More</h3>
+**Data science · AI systems engineering · Graph databases · Applied research**
 
-As a dedicated software engineer, I thrive at the intersection of data, technology, and finance. My journey has been marked by a relentless pursuit of knowledge in cutting-edge technologies such as graph databases, artificial intelligence, and the fascinating world of stock markets. I specialize in developing intelligent solutions that leverage large language models (LLMs) and chatbots to drive efficiency, insights, and value.
+I build systems that connect data, machine learning and software engineering to solve practical problems. My work focuses on local AI infrastructure, knowledge graphs, retrieval-augmented generation (RAG), agent evaluation and learning, and multimodal data processing. My background in data science and analytics informs how I approach engineering: measure outcomes, make trade-offs explicit, and preserve evidence.
 
-## Public research and manuscripts
+This is the public starting point for my work — a curated portfolio of code, technical research, experiments and reproducible benchmarks.
 
-[**Full research and publication inventory**](RESEARCH.md) · [**Structured citation/source inventory**](RESEARCH_INVENTORY.json) · [**Reproducible benchmarks**](benchmarks/README.md) · [**Raw benchmark evidence**](benchmarks/results/2026-10-29-x1-370.json)
+[Selected projects](#selected-public-projects) · [Research](#research-and-technical-writing) · [Benchmark evidence](#selected-benchmark-results) · [Collaboration](#collaboration)
 
-| Research area | Public work |
+## What I work on
+
+- **AI infrastructure and local inference:** resource-aware model serving, heterogeneous compute, offline orchestration and agent execution.
+- **Knowledge and retrieval systems:** graph-backed memory, vector search, quantization, temporal/geospatial linkage and multimodal RAG.
+- **Agent learning and evaluation:** turning authorized coding-session traces into training data, measuring real task completion, and separating candidate improvements from deployment approval.
+- **Applied software and data engineering:** ingestion pipelines, service APIs, automation, operational reliability and reproducible analytics.
+
+## Selected public projects
+
+### AI systems, agents and model engineering
+
+| Project | What it does |
 | --- | --- |
-| **Dashcam embeddings & visual RAG** | [YOLO/scene embeddings](https://github.com/scottjoyner/auto-ingest/blob/main/auto_ingest/dashcam/yolo_embeddings.py) · [Vision RAG pipeline](https://github.com/scottjoyner/auto-ingest/blob/main/DASHCAM_VISION_PIPELINE.md) · [Dashcam research PDF](https://github.com/scottjoyner/auto-ingest/blob/main/Dashcam_Research.pdf) |
-| **Geospatial video & GPS linkage** | [Location association](https://github.com/scottjoyner/auto-ingest/blob/main/patch_missing_locationsv2.py) · [Trip reconstruction](https://github.com/scottjoyner/auto-ingest/blob/main/scripts/link_clips_to_trips.py) · [PhoneLog](https://github.com/scottjoyner/phonelog) |
-| **Vector embeddings, graph search & RAG** | [Public LaTeX manuscript](https://github.com/scottjoyner/generated_text/blob/main/latex/embeddings.tex) |
-| **Compact LLM representation geometry** | [1,200-prompt LaTeX paper](https://github.com/scottjoyner/llm-geometry/blob/main/docs/PAPER_1200.tex) · [PDF](https://github.com/scottjoyner/llm-geometry/blob/main/docs/PAPER_1200.pdf) · [experiments](https://github.com/scottjoyner/llm-geometry) |
+| [AssistX / auto-assist](https://github.com/scottjoyner/auto-assist) | Graph-backed control plane for offline AI agents: task allocation, execution fencing, recovery and operator-reviewed improvement candidates. |
+| [auto-router](https://github.com/scottjoyner/auto-router) | OpenAI-compatible offline inference gateway with route provenance, runtime validation, admission control and backpressure. |
+| [auto-finetune](https://github.com/scottjoyner/auto-finetune) | Coding-agent trace extraction, dataset cleaning, QLoRA training, held-out evaluation and agentic task benchmarks. |
+| [agent-harness](https://github.com/scottjoyner/agent-harness) | Real repository-task benchmark harness for comparing single-agent and bounded multi-agent execution, with evidence provenance. |
+| [lfm3-npu-tool](https://github.com/scottjoyner/lfm3-npu-tool) | CPU and NPU inference tooling for compact LiquidAI ONNX models. |
+| [clustered-compute](https://github.com/scottjoyner/clustered-compute) | Templates and automation for heterogeneous distributed compute using K3s, Ray, Ansible and shared storage. |
 
-*These are existing public manuscripts, research PDFs, and implementations. An authored arXiv submission has not been independently verified; see the inventory for status and attribution.*
+### Knowledge graphs, research and applications
 
-**Directly measured reranking (2026-10-29):** [Directly timed three-host rerank benchmark](benchmarks/results/2026-10-29-rerank-direct-multihost.json) · [reproduction and caveats](benchmarks/README.md). 45 measured runs across three Linux CPU hosts and 15 distinct synthetic seed/distribution cases. With 160 candidates, exact top-five matches were recovered on all tested cases, while direct end-to-end CPU latency was lower than an exact float32 scan. Quantization setup is measured separately, and **actual dashcam embeddings, GPU and production DB retrieval remain unmeasured**.
+| Project | What it does |
+| --- | --- |
+| [auto-ingest](https://github.com/scottjoyner/auto-ingest) | Distributed multimodal ingestion for video, audio and transcripts, linked to a Neo4j knowledge graph; includes visual retrieval and temporal/geospatial research. |
+| [llm-geometry](https://github.com/scottjoyner/llm-geometry) | Representation-geometry research toolkit for compact language models, including a 1,200-prompt benchmark and follow-up drift experiments. |
+| [PhoneLog](https://github.com/scottjoyner/phonelog) | Location-event ingestion with FastAPI, Neo4j, idempotent upserts and write-ahead-log replay. |
+| [Kipnerter](https://github.com/scottjoyner/kipnerter) | Web/API control-plane development for AI-enabled applications, with controlled adapters to underlying services. |
+| [Sophia](https://github.com/scottjoyner/Sophia) | Voice-agent development spanning speech recognition, synthesis, intent routing and graph integration. |
+| [Vitrial API](https://github.com/scottjoyner/vitrial-api) | Connected operations backend with FastAPI, PostgreSQL, versioned sync contracts and evidence storage. |
 
-**Two-stage reranking study (2026-10-29):** [Six-host, five-seed shortlist results](benchmarks/results/2026-10-29-rerank-multiseed.json) · [clustered/temporal stress results](benchmarks/results/2026-10-29-rerank-stress-multiseed.json) · [benchmark methods](benchmarks/README.md). Reranking 20 int8 candidates restored 100% top-5 recall on independent synthetic vectors but only 97.33% on the clustered control; 160 candidates reached 100% on those five clustered seeds. **Synthetic CPU evidence only, not real dashcam or GPU benchmarks.**
+These are public source repositories, not a claim that every component is deployed or production-ready. See each project's README, tests and release history for its current scope.
 
-**October 2026: high-dimensional quantization replication.** [**768D multi-seed results (30 runs)**](benchmarks/results/2026-10-29-768d-multiseed.json) · [Methods and GPU readiness](benchmarks/README.md). Five independent synthetic seeds across six Linux hosts; int8 recall@5 averaged 84.0% versus float32. CPU only.
+### Upstream exploration
 
-**Fleet benchmark replication (2026-10-29)**: [Eight-host results, methods and code](benchmarks/README.md) · [Machine-readable comparison](benchmarks/results/2026-10-29-fleet-summary.json) · [Compiled C benchmark](benchmarks/bench_vector.c). Eight CPU hosts completed the synthetic Python and compiled vector tests; no production location data or GPU inference was benchmarked.
+I also explore inference-engine and AI tooling through public forks, including [Strata](https://github.com/scottjoyner/strata) and [Neutronstar](https://github.com/scottjoyner/neutronstar). These are upstream-derived repositories, not claims of original authorship of the upstream engines; their histories identify the respective contributions.
 
-- 🔭 I’m currently working on **an AI-powered Assistant.**
+## Research and technical writing
 
-- 🌱 I’m currently learning **advanced techniques in graph databases and data modeling.**
+My public research interests include compact language-model representation geometry, efficient vector retrieval, and location-aware multimodal knowledge graphs.
 
-- 👯 I’m looking to collaborate on **projects involving AI, LLMs, and data analytics.**
+| Research area | Start here |
+| --- | --- |
+| Compact LLM geometry | [1,200-prompt manuscript (PDF)](https://github.com/scottjoyner/llm-geometry/blob/main/docs/PAPER_1200.pdf) · [Source and experiments](https://github.com/scottjoyner/llm-geometry) |
+| Vector embeddings, compression and RAG | [LaTeX manuscript](https://github.com/scottjoyner/generated_text/blob/main/latex/embeddings.tex) |
+| Visual RAG and dashcam embeddings | [Pipeline design](https://github.com/scottjoyner/auto-ingest/blob/main/DASHCAM_VISION_PIPELINE.md) · [YOLO embedding code](https://github.com/scottjoyner/auto-ingest/blob/main/auto_ingest/dashcam/yolo_embeddings.py) |
+| Geospatial and temporal graph linkage | [Location association](https://github.com/scottjoyner/auto-ingest/blob/main/patch_missing_locationsv2.py) · [Trip reconstruction](https://github.com/scottjoyner/auto-ingest/blob/main/scripts/link_clips_to_trips.py) |
 
-- 💬 Ask me about ** RAG architechure, graph databases, computer vision, or Transformers**
+[**Complete research and manuscript inventory**](RESEARCH.md) · [Machine-readable source and attribution inventory](RESEARCH_INVENTORY.json)
 
-- ⚡ Fun fact: **I'm an avid developer and a technology enthusiast who loves exploring the latest in tech and finance.**
+The linked materials include public drafts, proposals, implementation artifacts and experiments. The research inventory records attribution limitations; no independently verified arXiv publication or peer-reviewed status is claimed here.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> List your skills and tools here </p>
+## Selected benchmark results
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=scottjoyner&label=Profile%20views&color=0e75b6&style=flat" alt="scottjoyner" /> </p>
+Recorded October 29, 2026. The following are **synthetic CPU experiments** with source, raw measurements and stated limitations.
 
-[![Scott's GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=scottjoyner&theme=tokyonight)](https://git.io/streak-stats)
+| Experiment | Recorded result | Evidence |
+| --- | --- | --- |
+| Vector reranking at 768 dimensions, 32,768 clustered vectors | Median 4.89 ms vs 14.06 ms for full float32 search; 100% observed top-5 recall across five tested seeds | [10 timed trials](benchmarks/results/2026-10-29-rerank-direct-32768-x1-370.json) |
+| Frozen-policy held-out retrieval | Initial 99% recall target missed; revised policy reached 99.83% / 99.92% on a separate holdout | [Initial study](benchmarks/results/2026-10-29-holdout-frozen-policy.json) · [Second holdout](benchmarks/results/2026-10-29-policy-v2-second-holdout.json) |
+| Shared-index concurrency | Approximately 656–666 QPS and 14.7–14.8 ms client p95 with four workers and eight clients | [72 synchronized groups](benchmarks/results/2026-10-29-shared-server-uds.json) · [Overload receipts](benchmarks/results/2026-10-29-shared-server-overload.json) |
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=scottjoyner" alt="scottjoyner" /></a> </p>
+These results do not establish real-world embedding quality, production database performance or GPU throughput. Quantization setup and cache effects are documented separately. I retain negative results as well as improvements.
 
-<!-- You can add or modify sections according to your preferences -->
+[**Reproduction instructions, source and raw results**](benchmarks/README.md) · [Full benchmark highlights](BENCHMARK_HIGHLIGHTS.md)
 
-**32,768-vector CPU scale-up (2026-10-29):** [Ten directly timed trials](benchmarks/results/2026-10-29-rerank-direct-32768-x1-370.json) · [validated methodology](benchmarks/README.md). At 768 dimensions, int8 scanning plus float32 reranking of 160 candidates measured ~4.89 ms median versus ~14.06 ms exact float32 on clustered synthetic data, with 100% top-5 recall **on these five seeds only**; quantization incurred ~79 ms one-time cost and is excluded from query latency.
+## Technical focus
 
-**Held-out benchmark validation (2026-10-29):** [80-trial frozen-policy study](benchmarks/results/2026-10-29-holdout-frozen-policy.json) · [40-trial disjoint second validation](benchmarks/results/2026-10-29-policy-v2-second-holdout.json) · [methods, source and caveats](benchmarks/README.md). Initial 99% recall calibration **failed** on both 32,768-vector held-out distributions (98.67%/98.33%). A separately precommitted, more conservative M20/M80 policy reached **99.83%/99.92%** on a second synthetic CPU-only holdout. These are *not* actual dashcam or GPU results.
+| Area | Technologies and methods |
+| --- | --- |
+| Data science and analytics | Python, SQL, SAS, statistical analysis, benchmarking and evaluation |
+| AI and machine learning | LLM inference, RAG, embeddings, PyTorch ecosystem, QLoRA, ONNX, agent evaluation |
+| Data and backend systems | Neo4j, Cypher, PostgreSQL, SQLite, FastAPI, REST APIs |
+| Systems and infrastructure | Rust and C/C++ systems work, Linux, Docker, Kubernetes/K3s, Ray, Ansible, CPU/GPU/NPU compute |
+| Engineering practices | Version control, reproducible experiments, provenance, regression testing, privacy-aware data handling and controlled releases |
 
-**Query-only adaptive retrieval (2026-10-29):** [300-query calibration](benchmarks/results/2026-10-29-score-margin-calibration.json) · [960 held-out queries](benchmarks/results/2026-10-29-score-margin-holdout.json) · [40 matched fixed160 comparisons](benchmarks/results/2026-10-29-score-margin-vs-fixed160.json) · [methods](benchmarks/README.md). A fixed quantized-score margin threshold of 0.0064 yielded **99.58–100% top-five recall** across five unseen synthetic CPU groups without a distribution-label oracle. Critical negative control: adaptation yielded only **~2–9% additional median paired speedup over fixed160**, much smaller than the ~2.9× ratio versus full float32 search. No real dashcam, SensorGraft production query, GPU, or arXiv publication is claimed.
+## Collaboration
 
-**Per-vector int8 scaling replication (2026-10-29):** [60 held-out synthetic CPU trials](benchmarks/results/2026-10-29-quant-scales-60case-holdout.json) · [25 cross-fleet CPU trials](benchmarks/results/2026-10-29-quant-scales-peer.json) · [methods and memory caveats](benchmarks/README.md). At 768 dimensions, per-vector absmax int8 + float32 rerank 20 restored **100% observed top-five recall across six tested synthetic workloads** versus fixed-scale int8 recall of **96.83% / 95.50%** on clustered 8K/32K vectors. Peer replication on Deathstar, Lenovo and Raspberry Pi confirmed deterministic hit totals. This is not a guarantee for real embeddings or a GPU result. Retaining the original float32 representations plus int8 and scale costs **25.1% more raw vector memory than float32 alone**.
+I'm interested in collaborating on efficient local AI, graph-native reasoning and retrieval, agent learning, model evaluation and practical data engineering.
 
-**Secondary-storage reranking (2026-10-29):** [100 raw synthetic CPU trials](benchmarks/results/2026-10-29-float-storage-study.json) · [file-backed C benchmark](benchmarks/bench_float_storage.c) · [full methodology](benchmarks/README.md). With 32,768 768D clustered vectors, float32 rerank candidates fetched via warm-cache `pread` used **26.4 MiB measured process RSS** versus **122.3 MiB** for float32 in process RAM, at **4.70 ms versus 4.67 ms** median query time (M20). Cache-drop hints significantly increased latency; Linux page cache means process RSS reductions are **not whole-system memory savings**. This is synthetic CPU evidence, not deployed SensorGraft or ROCm.
+For technical questions or contributions, open an issue or pull request in the relevant public repository. For a broader overview, start with this profile and the research inventory.
 
-**Contiguous float32 candidate-read benchmark (2026-10-29):** [280-run raw evidence](benchmarks/results/2026-10-29-coalesced-reads-280-runs.json) · [C source](benchmarks/bench_coalesced_reads.c) · [full reproducibility and caveats](benchmarks/README.md). Sorting selected float32 candidate IDs and combining adjacent records cut `pread` calls **99.3%** for the 32,768-vector temporal/M160 synthetic CPU workload, but **0%** for clustered data with scattered IDs. Correctness parity passed on all 40 seeded dataset/M cases across seven modes. Latency gains are locality-dependent and noisy; cache-hint results do not prove cold-device latency. This is not production SensorGraft or ROCm performance.
+[GitHub profile](https://github.com/scottjoyner) · [All public repositories](https://github.com/scottjoyner?tab=repositories)
 
-**Synchronized concurrency benchmark (2026-10-29):** [48 gated groups / 112 low-priority worker processes / 10,752 timed synthetic queries](benchmarks/results/2026-10-29-concurrent-candidate-io.json) · [compiled worker](benchmarks/bench_concurrent_reads.c) · [methods and limitations](benchmarks/README.md). For 32,768 temporal 768D vectors per worker, four independent warm file-backed coalesced workers delivered **574 completed queries/s** with **7.66 ms pooled p95**; for clustered data, **688 queries/s** and **7.14 ms pooled p95**. Cache-hinted clustered retrieval fell to **219 queries/s** and **21.48 ms p95**. All synthetic exact top-5 checks passed. These are independent per-process indexes and files, **not a shared production SensorGraft service**; summed process RSS excludes kernel page cache.
+---
 
-**Shared-index concurrency and backpressure (2026-10-29):** [72 synchronized groups / 4,992 exact synthetic client requests](benchmarks/results/2026-10-29-shared-server-uds.json) · [18 overload groups / 432 explicit response receipts](benchmarks/results/2026-10-29-shared-server-overload.json) · [shared C Unix-socket server](benchmarks/bench_shared_server.c) · [methods and caveats](benchmarks/README.md). One shared read-only synthetic 32,768 × 768D index was served by 1 or 4 threads to 1/4/8 concurrent clients. At eight clients, four-worker file-backed coalesced retrieval delivered about **656–666 QPS** with **14.7–14.8 ms client p95**, versus **186–198 QPS** and **47–54 ms p95** on one worker; queue delay drove the difference. Server ready-state process RSS was **~27 MiB file-backed vs ~125 MiB float32 RAM**; Linux page cache remains unaccounted. Under deliberate overload, a one-worker/two-slot queue returned **378 explicit BUSY replies** and **54 exact successful responses**. This is synthetic UDS research, not production SensorGraft or ROCm.
+**Evidence policy:** This portfolio links to public source and documented research. Private datasets, credentials, personal records and internal deployment details are not part of this public reference. A benchmark result, prototype or successful test should not be confused with production qualification.
