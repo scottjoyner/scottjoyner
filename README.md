@@ -10,6 +10,8 @@ This is the public starting point for my work — a curated portfolio of code, t
 
 ## Start here
 
+**Portfolio website source:** [browse the static site](docs/index.html) · [professional brief](docs/profile.html) · [project catalog (JSON)](docs/projects.json) · [preview and publishing instructions](docs/README.md). Website hosting status is separate from the published repository source.
+
 | If you want to understand… | Read |
 | --- | --- |
 | What I have built and investigated | [Six engineering and research case studies](CASE_STUDIES.md) |

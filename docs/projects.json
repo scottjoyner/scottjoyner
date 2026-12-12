@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "maintainer": "Scott Joyner",
+  "updated": "2026-12-12",
+  "portfolio": "https://github.com/scottjoyner/scottjoyner",
+  "projects": [
+    {
+      "name": "AssistX",
+      "repository": "https://github.com/scottjoyner/auto-assist",
+      "category": "AI systems",
+      "summary": "Graph-backed coordination of local agent work, durable task state, recovery and approval.",
+      "technologies": "Python · Neo4j",
+      "evidence": "https://github.com/scottjoyner/auto-assist/blob/main/docs/HIGH_LEVEL_DESIGN.md",
+      "relationship": "original repository (not a GitHub fork)",
+      "status": "public source; deployment not attested"
+    },
+    {
+      "name": "Auto-Router",
+      "repository": "https://github.com/scottjoyner/auto-router",
+      "category": "AI systems",
+      "summary": "Offline OpenAI-compatible inference gateway with admission control and route provenance.",
+      "technologies": "Python · APIs",
+      "evidence": "https://github.com/scottjoyner/auto-router/blob/main/README.md",
+      "relationship": "original repository (not a GitHub fork)",
+      "status": "public source; deployment not attested"
+    },
+    {
+      "name": "Auto-Finetune",
+      "repository": "https://github.com/scottjoyner/auto-finetune",
+      "category": "AI systems",
+      "summary": "Authorized agent trace preparation, candidate fine-tuning and held-out evaluation.",
+      "technologies": "Python · QLoRA",
+      "evidence": "https://github.com/scottjoyner/auto-finetune/blob/main/README.md",
+      "relationship": "original repository (not a GitHub fork)",
+      "status": "public source; deployment not attested"
+    },
+    {
+      "name": "Agent Harness",
+      "repository": "https://github.com/scottjoyner/agent-harness",
+      "category": "AI systems",
+      "summary": "Controlled repository-task experiments with source-bound evaluation evidence.",
+      "technologies": "Python · Evaluation",
+      "evidence": "https://github.com/scottjoyner/agent-harness/blob/main/docs/REAL-TASK-BENCHMARK.md",
+      "relationship": "original repository (not a GitHub fork)",
+      "status": "public source; deployment not attested"
+    },
+    {
+      "name": "LFM3 NPU Tool",
+      "repository": "https://github.com/scottjoyner/lfm3-npu-tool",
+      "category": "AI systems",
+      "summary": "Compact model CPU/NPU inference experiments with documented benchmark limitations.",
+      "technologies": "ONNX · AMD NPU",
+      "evidence": "https://github.com/scottjoyner/lfm3-npu-tool/blob/master/BENCHMARK_RESULTS.md",
+      "relationship": "original repository (not a GitHub fork)",
+      "status": "public source; deployment not attested"
+    },
+    {
+      "name": "Clustered Compute",
+      "repository": "https://github.com/scottjoyner/clustered-compute",
+      "category": "Infrastructure",
+      "summary": "Heterogeneous compute and storage provisioning templates.",
+      "technologies": "K3s · Ray · Ansible",
+      "evidence": "https://github.com/scottjoyner/clustered-compute/blob/main/README.md",
+      "relationship": "original repository (not a GitHub fork)",
+      "status": "public source; deployment not attested"
+    },
+    {
+      "name": "Auto-Ingest",
+      "repository": "https://github.com/scottjoyner/auto-ingest",
+      "category": "Data and research",
+      "summary": "Multimodal ingestion, graph-backed semantic retrieval and temporal association.",
+      "technologies": "Python · Neo4j",
+      "evidence": "https://github.com/scottjoyner/auto-ingest/blob/main/README.md",
+      "relationship": "original repository (not a GitHub fork)",
+      "status": "public source; deployment not attested"
+    },
+    {
+      "name": "LLM Geometry",
+      "repository": "https://github.com/scottjoyner/llm-geometry",
+      "category": "Data and research",
+      "summary": "Compact language-model representation analysis across a 1,200-prompt experiment.",
+      "technologies": "Python · CKA · RSA",
+      "evidence": "https://github.com/scottjoyner/llm-geometry/blob/main/docs/OBSERVATIONS_1200.md",
+      "relationship": "original repository (not a GitHub fork)",
+      "status": "public source; deployment not attested"
+    },
+    {
+      "name": "PhoneLog",
+      "repository": "https://github.com/scottjoyner/phonelog",
+      "category": "Data and research",
+      "summary": "Location-event ingestion, idempotent writes and write-ahead-log replay.",
+      "technologies": "FastAPI · Neo4j",
+      "evidence": "https://github.com/scottjoyner/phonelog/blob/main/README.md",
+      "relationship": "original repository (not a GitHub fork)",
+      "status": "public source; deployment not attested"
+    },
+    {
+      "name": "Kipnerter",
+      "repository": "https://github.com/scottjoyner/kipnerter",
+      "category": "Applications",
+      "summary": "Application-facing web and API control-plane development.",
+      "technologies": "Python · Web APIs",
+      "evidence": "https://github.com/scottjoyner/kipnerter/blob/main/README.md",
+      "relationship": "original repository (not a GitHub fork)",
+      "status": "public source; deployment not attested"
+    },
+    {
+      "name": "Sophia",
+      "repository": "https://github.com/scottjoyner/Sophia",
+      "category": "Applications",
+      "summary": "Voice interaction, speech recognition, synthesis and intent routing.",
+      "technologies": "Python · Speech AI",
+      "evidence": "https://github.com/scottjoyner/Sophia/blob/master/README.md",
+      "relationship": "original repository (not a GitHub fork)",
+      "status": "public source; deployment not attested"
+    },
+    {
+      "name": "Vitrial API",
+      "repository": "https://github.com/scottjoyner/vitrial-api",
+      "category": "Applications",
+      "summary": "Versioned connected-operations synchronization and evidence storage.",
+      "technologies": "FastAPI · PostgreSQL",
+      "evidence": "https://github.com/scottjoyner/vitrial-api/blob/main/README.md",
+      "relationship": "original repository (not a GitHub fork)",
+      "status": "public source; deployment not attested"
+    }
+  ],
+  "upstream_forks": [
+    {
+      "name": "Strata",
+      "repository": "https://github.com/scottjoyner/strata",
+      "relationship": "upstream fork"
+    },
+    {
+      "name": "Neutronstar",
+      "repository": "https://github.com/scottjoyner/neutronstar",
+      "relationship": "upstream fork"
+    }
+  ],
+  "reported_metrics": [
+    {
+      "value": "2.88×",
+      "label": "Median retrieval latency ratio",
+      "scope": "32,768 synthetic CPU vectors; five tested seeds; 14.06 ms vs 4.89 ms",
+      "evidence": "https://github.com/scottjoyner/scottjoyner/blob/main/benchmarks/results/2026-10-29-rerank-direct-32768-x1-370.json"
+    },
+    {
+      "value": "1,200",
+      "label": "Prompts in geometry experiment",
+      "scope": "Five compact models; source-reported experiment",
+      "evidence": "https://github.com/scottjoyner/llm-geometry/blob/main/docs/OBSERVATIONS_1200.md"
+    },
+    {
+      "value": "26.6 tok/s",
+      "label": "Reported NPU decoding",
+      "scope": "Five prompts; unequal-quality CPU comparator",
+      "evidence": "https://github.com/scottjoyner/lfm3-npu-tool/blob/master/BENCHMARK_RESULTS.md"
+    },
+    {
+      "value": "99.92%",
+      "label": "Top-five recall on one holdout",
+      "scope": "Revised policy on a separate synthetic CPU distribution",
+      "evidence": "https://github.com/scottjoyner/scottjoyner/blob/main/benchmarks/results/2026-10-29-policy-v2-second-holdout.json"
+    }
+  ],
+  "scope": "Curated public source and historical reported evidence, not a comprehensive inventory or production attestation."
+}

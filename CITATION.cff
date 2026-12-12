@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite this repository for the public portfolio and its documentation; cite individual research artifacts separately."
+title: "Scott Joyner: Engineering and Research Portfolio"
+type: software
+authors:
+  - family-names: Joyner
+    given-names: Scott
+repository-code: "https://github.com/scottjoyner/scottjoyner"
+url: "https://github.com/scottjoyner/scottjoyner"

@@ -2,6 +2,12 @@
 
 [Home](README.md)
 
+## 2026-12-12 — Website and discoverability
+
+- Added a responsive static portfolio website with search/filter, historical evidence and a print-ready professional brief.
+- Added a curated machine-readable project catalog and portfolio citation metadata.
+- Included local preview and GitHub Pages publishing instructions; Pages hosting was not configured or verified by this update.
+
 ## 2026-12-12 — Technical portfolio expansion
 
 - Added a conceptual architecture map connecting the public AI, retrieval and application project families.
