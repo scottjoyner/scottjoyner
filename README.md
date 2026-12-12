@@ -8,6 +8,18 @@ This is the public starting point for my work — a curated portfolio of code, t
 
 [Selected projects](#selected-public-projects) · [Research](#research-and-technical-writing) · [Benchmark evidence](#selected-benchmark-results) · [Collaboration](#collaboration)
 
+## Start here
+
+| If you want to understand… | Read |
+| --- | --- |
+| What I have built and investigated | [Six engineering and research case studies](CASE_STUDIES.md) |
+| How the systems relate | [Architecture and component boundaries](ARCHITECTURE.md) |
+| My technical capabilities | [Skills backed by public artifacts](SKILLS.md) |
+| Research results and reproducibility | [Research inventory](RESEARCH.md) · [Benchmark highlights](BENCHMARK_HIGHLIGHTS.md) |
+| What I intend to investigate next | [Public research agenda](ROADMAP.md) |
+
+**Featured evidence:** [2.88× median latency ratio in a synthetic vector retrieval study](CASE_STUDIES.md#1-resource-efficient-vector-retrieval) · [1,200-prompt compact-model geometry experiment](CASE_STUDIES.md#2-compact-language-model-representation-geometry) · [26.6 tokens/s reported compact-model NPU decode speed](CASE_STUDIES.md#3-compact-model-inference-on-heterogeneous-hardware). See each case study for workload and limitations.
+
 ## What I work on
 
 - **AI infrastructure and local inference:** resource-aware model serving, heterogeneous compute, offline orchestration and agent execution.
@@ -90,7 +102,7 @@ I'm interested in collaborating on efficient local AI, graph-native reasoning an
 
 For technical questions or contributions, open an issue or pull request in the relevant public repository. For a broader overview, start with this profile and the research inventory.
 
-[GitHub profile](https://github.com/scottjoyner) · [All public repositories](https://github.com/scottjoyner?tab=repositories)
+[GitHub profile](https://github.com/scottjoyner) · [All public repositories](https://github.com/scottjoyner?tab=repositories) · [Portfolio changelog](CHANGELOG.md)
 
 ---
 
