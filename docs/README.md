@@ -23,3 +23,7 @@ The files are ready for GitHub Pages. If Pages is not already configured for thi
 Update `projects.json` and the corresponding static project cards when public project scope changes. The JSON is a curated catalog, not a census. Historical numbers require source references and conditions. Do not add private projects, sensitive data or unsupported performance claims.
 
 The professional brief intentionally does not invent job titles, employment dates, degrees or certifications.
+
+## Research laboratory
+
+Open `lab.html` in the local preview to explore recorded measurements and run a deterministic synthetic retrieval demonstration. See [methods](../LAB.md). The public lab does not execute models or access private records.

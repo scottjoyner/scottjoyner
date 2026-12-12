@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-12 — Research lab and flagship narrative
+
+- Added an interactive historical evidence explorer with 50 retrieval trials and 72 concurrency groups, pinned to original Git blobs.
+- Added a deterministic browser retrieval experiment with exact reference, quantized shortlist and float reranking, plus a Node.js regression test.
+- Reframed the homepage around coordinated local intelligence, evidence retrieval and agent learning.
+- Historical hardware measurements were not rerun; hosting and browser-level testing remain separate.
+
 ## 2026-12-12 — Website and discoverability
 
 - Added a responsive static portfolio website with search/filter, historical evidence and a print-ready professional brief.

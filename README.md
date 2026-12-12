@@ -1,14 +1,16 @@
 # Scott Joyner
 
-**Data science · AI systems engineering · Graph databases · Applied research**
+**Data scientist and AI systems engineer | Resource-efficient local intelligence, graph retrieval and agent learning**
 
-I build systems that connect data, machine learning and software engineering to solve practical problems. My work focuses on local AI infrastructure, knowledge graphs, retrieval-augmented generation (RAG), agent evaluation and learning, and multimodal data processing. My background in data science and analytics informs how I approach engineering: measure outcomes, make trade-offs explicit, and preserve evidence.
+I build systems that coordinate local AI agents, retrieve evidence from multimodal knowledge graphs, and evaluate whether learning from agent work actually improves task completion. My research connects resource-efficient inference, retrieval and model evaluation. The common question is how to make useful intelligence more reliable and efficient under real compute constraints.
 
 This is the public starting point for my work — a curated portfolio of code, technical research, experiments and reproducible benchmarks.
 
 [Selected projects](#selected-public-projects) · [Research](#research-and-technical-writing) · [Benchmark evidence](#selected-benchmark-results) · [Collaboration](#collaboration)
 
 ## Start here
+
+**Research Lab 001 — vector retrieval:** [runnable browser lab source](docs/lab.html) · [methods and reproduction](LAB.md) · [deterministic algorithm tests](tests/lab.test.cjs). Explore 50 recorded retrieval trials and 72 concurrency groups or generate a new synthetic experiment with an adjustable shortlist. No private data or model endpoint required.
 
 **Portfolio website source:** [browse the static site](docs/index.html) · [professional brief](docs/profile.html) · [project catalog (JSON)](docs/projects.json) · [preview and publishing instructions](docs/README.md). Website hosting status is separate from the published repository source.
 
