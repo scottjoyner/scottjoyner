@@ -34,3 +34,4 @@ jobs:
           node tests/geometry.test.cjs
           node tests/graph.test.cjs
           node tests/allocation.test.cjs
+          node tests/learning.test.cjs

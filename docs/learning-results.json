@@ -1,0 +1,3060 @@
+{
+  "schema": 1,
+  "kind": "synthetic_verified_correction",
+  "seeds": 64,
+  "train_per_seed": 24,
+  "test_per_seed": 64,
+  "shift_per_seed": 64,
+  "checks": 320,
+  "rows": [
+    {
+      "seed": 1,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 20,
+            "total": 64
+          },
+          "shift": {
+            "correct": 4,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 6,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 40,
+            "total": 64
+          },
+          "shift": {
+            "correct": 13,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 17,
+          "corrected": 11,
+          "rejected": 7,
+          "standard": {
+            "correct": 51,
+            "total": 64
+          },
+          "shift": {
+            "correct": 45,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 2,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 9,
+            "total": 64
+          },
+          "shift": {
+            "correct": 1,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 3,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 16,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 18,
+          "corrected": 15,
+          "rejected": 6,
+          "standard": {
+            "correct": 54,
+            "total": 64
+          },
+          "shift": {
+            "correct": 57,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 3,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 9,
+            "total": 64
+          },
+          "shift": {
+            "correct": 2,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 7,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 32,
+            "total": 64
+          },
+          "shift": {
+            "correct": 57,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 17,
+          "corrected": 10,
+          "rejected": 7,
+          "standard": {
+            "correct": 59,
+            "total": 64
+          },
+          "shift": {
+            "correct": 51,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 4,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 12,
+            "total": 64
+          },
+          "shift": {
+            "correct": 7,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 7,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 22,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 19,
+          "corrected": 12,
+          "rejected": 5,
+          "standard": {
+            "correct": 61,
+            "total": 64
+          },
+          "shift": {
+            "correct": 61,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 5,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 6,
+            "total": 64
+          },
+          "shift": {
+            "correct": 3,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 6,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 27,
+            "total": 64
+          },
+          "shift": {
+            "correct": 8,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 18,
+          "corrected": 12,
+          "rejected": 6,
+          "standard": {
+            "correct": 54,
+            "total": 64
+          },
+          "shift": {
+            "correct": 53,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 6,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 29,
+            "total": 64
+          },
+          "shift": {
+            "correct": 17,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 9,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 57,
+            "total": 64
+          },
+          "shift": {
+            "correct": 49,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 18,
+          "corrected": 9,
+          "rejected": 6,
+          "standard": {
+            "correct": 64,
+            "total": 64
+          },
+          "shift": {
+            "correct": 64,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 7,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 10,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 4,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 17,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 19,
+          "corrected": 15,
+          "rejected": 5,
+          "standard": {
+            "correct": 55,
+            "total": 64
+          },
+          "shift": {
+            "correct": 50,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 8,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 9,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 4,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 21,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 17,
+          "corrected": 13,
+          "rejected": 7,
+          "standard": {
+            "correct": 64,
+            "total": 64
+          },
+          "shift": {
+            "correct": 53,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 9,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 11,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 4,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 16,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 15,
+          "corrected": 11,
+          "rejected": 9,
+          "standard": {
+            "correct": 52,
+            "total": 64
+          },
+          "shift": {
+            "correct": 56,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 10,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 24,
+            "total": 64
+          },
+          "shift": {
+            "correct": 8,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 7,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 28,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 21,
+          "corrected": 14,
+          "rejected": 3,
+          "standard": {
+            "correct": 46,
+            "total": 64
+          },
+          "shift": {
+            "correct": 50,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 11,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 30,
+            "total": 64
+          },
+          "shift": {
+            "correct": 26,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 10,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 54,
+            "total": 64
+          },
+          "shift": {
+            "correct": 46,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 19,
+          "corrected": 9,
+          "rejected": 5,
+          "standard": {
+            "correct": 61,
+            "total": 64
+          },
+          "shift": {
+            "correct": 55,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 12,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 12,
+            "total": 64
+          },
+          "shift": {
+            "correct": 3,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 7,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 44,
+            "total": 64
+          },
+          "shift": {
+            "correct": 32,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 19,
+          "corrected": 12,
+          "rejected": 5,
+          "standard": {
+            "correct": 53,
+            "total": 64
+          },
+          "shift": {
+            "correct": 59,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 13,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 3,
+            "total": 64
+          },
+          "shift": {
+            "correct": 2,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 3,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 18,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 17,
+          "corrected": 14,
+          "rejected": 7,
+          "standard": {
+            "correct": 50,
+            "total": 64
+          },
+          "shift": {
+            "correct": 64,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 14,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 29,
+            "total": 64
+          },
+          "shift": {
+            "correct": 18,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 6,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 11,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 22,
+          "corrected": 16,
+          "rejected": 2,
+          "standard": {
+            "correct": 49,
+            "total": 64
+          },
+          "shift": {
+            "correct": 40,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 15,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 31,
+            "total": 64
+          },
+          "shift": {
+            "correct": 21,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 6,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 33,
+            "total": 64
+          },
+          "shift": {
+            "correct": 53,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 19,
+          "corrected": 13,
+          "rejected": 5,
+          "standard": {
+            "correct": 58,
+            "total": 64
+          },
+          "shift": {
+            "correct": 50,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 16,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 15,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 8,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 28,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 20,
+          "corrected": 12,
+          "rejected": 4,
+          "standard": {
+            "correct": 59,
+            "total": 64
+          },
+          "shift": {
+            "correct": 53,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 17,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 23,
+            "total": 64
+          },
+          "shift": {
+            "correct": 10,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 4,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 20,
+            "total": 64
+          },
+          "shift": {
+            "correct": 4,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 15,
+          "corrected": 11,
+          "rejected": 9,
+          "standard": {
+            "correct": 46,
+            "total": 64
+          },
+          "shift": {
+            "correct": 64,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 18,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 26,
+            "total": 64
+          },
+          "shift": {
+            "correct": 9,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 9,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 51,
+            "total": 64
+          },
+          "shift": {
+            "correct": 63,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 19,
+          "corrected": 10,
+          "rejected": 5,
+          "standard": {
+            "correct": 54,
+            "total": 64
+          },
+          "shift": {
+            "correct": 42,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 19,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 23,
+            "total": 64
+          },
+          "shift": {
+            "correct": 5,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 5,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 32,
+            "total": 64
+          },
+          "shift": {
+            "correct": 53,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 18,
+          "corrected": 13,
+          "rejected": 6,
+          "standard": {
+            "correct": 64,
+            "total": 64
+          },
+          "shift": {
+            "correct": 63,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 20,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 14,
+            "total": 64
+          },
+          "shift": {
+            "correct": 5,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 5,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 31,
+            "total": 64
+          },
+          "shift": {
+            "correct": 49,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 20,
+          "corrected": 15,
+          "rejected": 4,
+          "standard": {
+            "correct": 61,
+            "total": 64
+          },
+          "shift": {
+            "correct": 63,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 21,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 13,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 5,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 30,
+            "total": 64
+          },
+          "shift": {
+            "correct": 16,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 18,
+          "corrected": 13,
+          "rejected": 6,
+          "standard": {
+            "correct": 52,
+            "total": 64
+          },
+          "shift": {
+            "correct": 37,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 22,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 15,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 6,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 27,
+            "total": 64
+          },
+          "shift": {
+            "correct": 24,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 20,
+          "corrected": 14,
+          "rejected": 4,
+          "standard": {
+            "correct": 44,
+            "total": 64
+          },
+          "shift": {
+            "correct": 41,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 23,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 22,
+            "total": 64
+          },
+          "shift": {
+            "correct": 12,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 8,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 49,
+            "total": 64
+          },
+          "shift": {
+            "correct": 62,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 16,
+          "corrected": 8,
+          "rejected": 8,
+          "standard": {
+            "correct": 56,
+            "total": 64
+          },
+          "shift": {
+            "correct": 60,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 24,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 7,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 5,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 28,
+            "total": 64
+          },
+          "shift": {
+            "correct": 48,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 18,
+          "corrected": 13,
+          "rejected": 6,
+          "standard": {
+            "correct": 53,
+            "total": 64
+          },
+          "shift": {
+            "correct": 62,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 25,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 23,
+            "total": 64
+          },
+          "shift": {
+            "correct": 2,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 7,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 43,
+            "total": 64
+          },
+          "shift": {
+            "correct": 20,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 16,
+          "corrected": 9,
+          "rejected": 8,
+          "standard": {
+            "correct": 49,
+            "total": 64
+          },
+          "shift": {
+            "correct": 36,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 26,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 6,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 2,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 15,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 19,
+          "corrected": 17,
+          "rejected": 5,
+          "standard": {
+            "correct": 59,
+            "total": 64
+          },
+          "shift": {
+            "correct": 62,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 27,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 11,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 4,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 39,
+            "total": 64
+          },
+          "shift": {
+            "correct": 48,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 17,
+          "corrected": 13,
+          "rejected": 7,
+          "standard": {
+            "correct": 46,
+            "total": 64
+          },
+          "shift": {
+            "correct": 63,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 28,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 11,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 6,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 16,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 20,
+          "corrected": 14,
+          "rejected": 4,
+          "standard": {
+            "correct": 56,
+            "total": 64
+          },
+          "shift": {
+            "correct": 59,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 29,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 3,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 3,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 32,
+            "total": 64
+          },
+          "shift": {
+            "correct": 33,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 16,
+          "corrected": 13,
+          "rejected": 8,
+          "standard": {
+            "correct": 57,
+            "total": 64
+          },
+          "shift": {
+            "correct": 63,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 30,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 28,
+            "total": 64
+          },
+          "shift": {
+            "correct": 56,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 7,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 28,
+            "total": 64
+          },
+          "shift": {
+            "correct": 55,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 17,
+          "corrected": 10,
+          "rejected": 7,
+          "standard": {
+            "correct": 43,
+            "total": 64
+          },
+          "shift": {
+            "correct": 61,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 31,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 12,
+            "total": 64
+          },
+          "shift": {
+            "correct": 4,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 7,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 35,
+            "total": 64
+          },
+          "shift": {
+            "correct": 41,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 18,
+          "corrected": 11,
+          "rejected": 6,
+          "standard": {
+            "correct": 62,
+            "total": 64
+          },
+          "shift": {
+            "correct": 48,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 32,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 10,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 7,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 38,
+            "total": 64
+          },
+          "shift": {
+            "correct": 17,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 18,
+          "corrected": 11,
+          "rejected": 6,
+          "standard": {
+            "correct": 54,
+            "total": 64
+          },
+          "shift": {
+            "correct": 57,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 33,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 10,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 10,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 38,
+            "total": 64
+          },
+          "shift": {
+            "correct": 37,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 21,
+          "corrected": 11,
+          "rejected": 3,
+          "standard": {
+            "correct": 51,
+            "total": 64
+          },
+          "shift": {
+            "correct": 61,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 34,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 13,
+            "total": 64
+          },
+          "shift": {
+            "correct": 17,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 6,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 30,
+            "total": 64
+          },
+          "shift": {
+            "correct": 44,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 18,
+          "corrected": 12,
+          "rejected": 6,
+          "standard": {
+            "correct": 58,
+            "total": 64
+          },
+          "shift": {
+            "correct": 57,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 35,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 15,
+            "total": 64
+          },
+          "shift": {
+            "correct": 2,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 10,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 53,
+            "total": 64
+          },
+          "shift": {
+            "correct": 57,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 20,
+          "corrected": 10,
+          "rejected": 4,
+          "standard": {
+            "correct": 58,
+            "total": 64
+          },
+          "shift": {
+            "correct": 54,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 36,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 22,
+            "total": 64
+          },
+          "shift": {
+            "correct": 21,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 6,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 40,
+            "total": 64
+          },
+          "shift": {
+            "correct": 29,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 19,
+          "corrected": 13,
+          "rejected": 5,
+          "standard": {
+            "correct": 46,
+            "total": 64
+          },
+          "shift": {
+            "correct": 26,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 37,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 13,
+            "total": 64
+          },
+          "shift": {
+            "correct": 6,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 4,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 24,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 21,
+          "corrected": 17,
+          "rejected": 3,
+          "standard": {
+            "correct": 60,
+            "total": 64
+          },
+          "shift": {
+            "correct": 63,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 38,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 28,
+            "total": 64
+          },
+          "shift": {
+            "correct": 9,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 9,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 51,
+            "total": 64
+          },
+          "shift": {
+            "correct": 48,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 21,
+          "corrected": 12,
+          "rejected": 3,
+          "standard": {
+            "correct": 63,
+            "total": 64
+          },
+          "shift": {
+            "correct": 61,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 39,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 13,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 7,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 20,
+            "total": 64
+          },
+          "shift": {
+            "correct": 49,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 18,
+          "corrected": 11,
+          "rejected": 6,
+          "standard": {
+            "correct": 64,
+            "total": 64
+          },
+          "shift": {
+            "correct": 62,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 40,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 17,
+            "total": 64
+          },
+          "shift": {
+            "correct": 2,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 8,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 45,
+            "total": 64
+          },
+          "shift": {
+            "correct": 57,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 22,
+          "corrected": 14,
+          "rejected": 2,
+          "standard": {
+            "correct": 62,
+            "total": 64
+          },
+          "shift": {
+            "correct": 64,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 41,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 25,
+            "total": 64
+          },
+          "shift": {
+            "correct": 3,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 6,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 40,
+            "total": 64
+          },
+          "shift": {
+            "correct": 8,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 20,
+          "corrected": 14,
+          "rejected": 4,
+          "standard": {
+            "correct": 61,
+            "total": 64
+          },
+          "shift": {
+            "correct": 60,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 42,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 14,
+            "total": 64
+          },
+          "shift": {
+            "correct": 7,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 6,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 34,
+            "total": 64
+          },
+          "shift": {
+            "correct": 51,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 21,
+          "corrected": 15,
+          "rejected": 3,
+          "standard": {
+            "correct": 60,
+            "total": 64
+          },
+          "shift": {
+            "correct": 54,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 43,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 12,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 5,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 28,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 18,
+          "corrected": 13,
+          "rejected": 6,
+          "standard": {
+            "correct": 57,
+            "total": 64
+          },
+          "shift": {
+            "correct": 57,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 44,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 16,
+            "total": 64
+          },
+          "shift": {
+            "correct": 5,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 11,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 22,
+            "total": 64
+          },
+          "shift": {
+            "correct": 10,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 17,
+          "corrected": 6,
+          "rejected": 7,
+          "standard": {
+            "correct": 55,
+            "total": 64
+          },
+          "shift": {
+            "correct": 59,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 45,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 14,
+            "total": 64
+          },
+          "shift": {
+            "correct": 17,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 6,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 14,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 22,
+          "corrected": 16,
+          "rejected": 2,
+          "standard": {
+            "correct": 55,
+            "total": 64
+          },
+          "shift": {
+            "correct": 55,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 46,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 28,
+            "total": 64
+          },
+          "shift": {
+            "correct": 44,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 7,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 38,
+            "total": 64
+          },
+          "shift": {
+            "correct": 43,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 20,
+          "corrected": 13,
+          "rejected": 4,
+          "standard": {
+            "correct": 62,
+            "total": 64
+          },
+          "shift": {
+            "correct": 64,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 47,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 37,
+            "total": 64
+          },
+          "shift": {
+            "correct": 44,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 9,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 30,
+            "total": 64
+          },
+          "shift": {
+            "correct": 53,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 16,
+          "corrected": 7,
+          "rejected": 8,
+          "standard": {
+            "correct": 46,
+            "total": 64
+          },
+          "shift": {
+            "correct": 58,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 48,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 4,
+            "total": 64
+          },
+          "shift": {
+            "correct": 2,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 6,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 31,
+            "total": 64
+          },
+          "shift": {
+            "correct": 10,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 19,
+          "corrected": 13,
+          "rejected": 5,
+          "standard": {
+            "correct": 57,
+            "total": 64
+          },
+          "shift": {
+            "correct": 52,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 49,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 14,
+            "total": 64
+          },
+          "shift": {
+            "correct": 3,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 3,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 33,
+            "total": 64
+          },
+          "shift": {
+            "correct": 11,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 20,
+          "corrected": 17,
+          "rejected": 4,
+          "standard": {
+            "correct": 61,
+            "total": 64
+          },
+          "shift": {
+            "correct": 62,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 50,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 10,
+            "total": 64
+          },
+          "shift": {
+            "correct": 1,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 3,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 12,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 15,
+          "corrected": 12,
+          "rejected": 9,
+          "standard": {
+            "correct": 55,
+            "total": 64
+          },
+          "shift": {
+            "correct": 60,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 51,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 15,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 4,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 27,
+            "total": 64
+          },
+          "shift": {
+            "correct": 10,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 20,
+          "corrected": 16,
+          "rejected": 4,
+          "standard": {
+            "correct": 48,
+            "total": 64
+          },
+          "shift": {
+            "correct": 62,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 52,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 12,
+            "total": 64
+          },
+          "shift": {
+            "correct": 2,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 8,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 59,
+            "total": 64
+          },
+          "shift": {
+            "correct": 53,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 20,
+          "corrected": 12,
+          "rejected": 4,
+          "standard": {
+            "correct": 59,
+            "total": 64
+          },
+          "shift": {
+            "correct": 58,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 53,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 22,
+            "total": 64
+          },
+          "shift": {
+            "correct": 2,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 4,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 33,
+            "total": 64
+          },
+          "shift": {
+            "correct": 35,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 24,
+          "corrected": 20,
+          "rejected": 0,
+          "standard": {
+            "correct": 60,
+            "total": 64
+          },
+          "shift": {
+            "correct": 61,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 54,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 10,
+            "total": 64
+          },
+          "shift": {
+            "correct": 2,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 5,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 28,
+            "total": 64
+          },
+          "shift": {
+            "correct": 5,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 20,
+          "corrected": 15,
+          "rejected": 4,
+          "standard": {
+            "correct": 60,
+            "total": 64
+          },
+          "shift": {
+            "correct": 64,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 55,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 12,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 7,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 22,
+            "total": 64
+          },
+          "shift": {
+            "correct": 16,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 20,
+          "corrected": 13,
+          "rejected": 4,
+          "standard": {
+            "correct": 46,
+            "total": 64
+          },
+          "shift": {
+            "correct": 40,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 56,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 21,
+            "total": 64
+          },
+          "shift": {
+            "correct": 10,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 7,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 27,
+            "total": 64
+          },
+          "shift": {
+            "correct": 16,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 17,
+          "corrected": 10,
+          "rejected": 7,
+          "standard": {
+            "correct": 63,
+            "total": 64
+          },
+          "shift": {
+            "correct": 59,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 57,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 32,
+            "total": 64
+          },
+          "shift": {
+            "correct": 31,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 9,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 51,
+            "total": 64
+          },
+          "shift": {
+            "correct": 63,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 19,
+          "corrected": 10,
+          "rejected": 5,
+          "standard": {
+            "correct": 61,
+            "total": 64
+          },
+          "shift": {
+            "correct": 63,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 58,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 26,
+            "total": 64
+          },
+          "shift": {
+            "correct": 9,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 9,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 38,
+            "total": 64
+          },
+          "shift": {
+            "correct": 11,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 21,
+          "corrected": 12,
+          "rejected": 3,
+          "standard": {
+            "correct": 59,
+            "total": 64
+          },
+          "shift": {
+            "correct": 53,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 59,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 13,
+            "total": 64
+          },
+          "shift": {
+            "correct": 9,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 3,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 34,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 13,
+          "corrected": 10,
+          "rejected": 11,
+          "standard": {
+            "correct": 55,
+            "total": 64
+          },
+          "shift": {
+            "correct": 50,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 60,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 22,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 0,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 23,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 19,
+          "corrected": 19,
+          "rejected": 5,
+          "standard": {
+            "correct": 63,
+            "total": 64
+          },
+          "shift": {
+            "correct": 63,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 61,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 5,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 4,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 39,
+            "total": 64
+          },
+          "shift": {
+            "correct": 16,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 21,
+          "corrected": 17,
+          "rejected": 3,
+          "standard": {
+            "correct": 51,
+            "total": 64
+          },
+          "shift": {
+            "correct": 61,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 62,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 12,
+            "total": 64
+          },
+          "shift": {
+            "correct": 2,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 7,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 42,
+            "total": 64
+          },
+          "shift": {
+            "correct": 8,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 17,
+          "corrected": 10,
+          "rejected": 7,
+          "standard": {
+            "correct": 53,
+            "total": 64
+          },
+          "shift": {
+            "correct": 60,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 63,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 2,
+            "total": 64
+          },
+          "shift": {
+            "correct": 0,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 3,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 21,
+            "total": 64
+          },
+          "shift": {
+            "correct": 45,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 18,
+          "corrected": 15,
+          "rejected": 6,
+          "standard": {
+            "correct": 51,
+            "total": 64
+          },
+          "shift": {
+            "correct": 52,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    },
+    {
+      "seed": 64,
+      "policies": {
+        "raw": {
+          "examples": 24,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 15,
+            "total": 64
+          },
+          "shift": {
+            "correct": 6,
+            "total": 64
+          }
+        },
+        "success": {
+          "examples": 10,
+          "corrected": 0,
+          "rejected": 0,
+          "standard": {
+            "correct": 37,
+            "total": 64
+          },
+          "shift": {
+            "correct": 33,
+            "total": 64
+          }
+        },
+        "verified": {
+          "examples": 19,
+          "corrected": 9,
+          "rejected": 5,
+          "standard": {
+            "correct": 47,
+            "total": 64
+          },
+          "shift": {
+            "correct": 64,
+            "total": 64
+          }
+        }
+      },
+      "train": 24,
+      "test": 64,
+      "shift": 64
+    }
+  ],
+  "totals": {
+    "raw": {
+      "examples": 1536,
+      "corrected": 0,
+      "rejected": 0,
+      "standard": {
+        "correct": 1030,
+        "total": 4096
+      },
+      "shift": {
+        "correct": 471,
+        "total": 4096
+      }
+    },
+    "success": {
+      "examples": 389,
+      "corrected": 0,
+      "rejected": 0,
+      "standard": {
+        "correct": 2042,
+        "total": 4096
+      },
+      "shift": {
+        "correct": 1609,
+        "total": 4096
+      }
+    },
+    "verified": {
+      "examples": 1196,
+      "corrected": 807,
+      "rejected": 340,
+      "standard": {
+        "correct": 3553,
+        "total": 4096
+      },
+      "shift": {
+        "correct": 3581,
+        "total": 4096
+      }
+    }
+  }
+}

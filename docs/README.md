@@ -33,3 +33,5 @@ Open `geometry.html` for the compact-model geometry explorer and synthetic CKA d
 Open `graph.html` for the provenance-aware evidence demonstration. Its synthetic fixtures are documented in [GRAPH_LAB.md](../GRAPH_LAB.md).
 
 Open `allocation.html` for the static assignment experiment. See [methods](../ALLOCATION_LAB.md).
+
+Open `learning.html` for the verified correction experiment. See [methods](../LEARNING_LAB.md).

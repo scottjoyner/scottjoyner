@@ -87,6 +87,11 @@ def main():
     assert allocation["scenarios"] == 192 and allocation["checks"] == 960
     assert allocation["totals"]["exact"]["utility"] >= allocation["totals"]["fastest"]["utility"]
     assert allocation["totals"]["exact"]["utility"] >= allocation["totals"]["priority"]["utility"]
+    learning = json.loads((DOCS / "learning-results.json").read_text(encoding="utf-8"))
+    assert learning["kind"] == "synthetic_verified_correction"
+    assert len(learning["rows"]) == 64 and learning["checks"] == 320
+    for policy in learning["totals"].values():
+        assert policy["standard"]["total"] == policy["shift"]["total"] == 4096
     print(f"PASS: {len(pages)} pages, {count} local references, {len(projects)} projects, 747 research records")
 if __name__ == "__main__":
     main()

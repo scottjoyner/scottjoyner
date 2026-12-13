@@ -2,6 +2,11 @@
 
 [Home](README.md)
 
+## 2026-12-12 — Verified learning from failures
+
+- Added a deterministic four-class learning experiment, three data admission policies, disjoint evaluation episodes and shifted-class evaluation.
+- Recorded 64 matched seed receipts and extended CI with reproducibility checks.
+
 ## 2026-12-12 — Resource-aware inference lab
 
 - Added a bounded exact assignment reference, two baselines, 192 matched synthetic scenarios and regression tests.
