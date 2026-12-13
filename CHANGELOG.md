@@ -2,6 +2,11 @@
 
 [Home](README.md)
 
+## 2026-12-12 — Reasoning receipt verification
+
+- Added a browser Web Crypto Merkle inclusion verifier, externally pinned fixture descriptor and separate arithmetic semantics.
+- Added independent Python-derived reference vectors and Node regression tests for invalid receipts and committed false claims.
+
 ## 2026-12-12 — Multimodal temporal association
 
 - Added clock calibration, two nearest-time baselines, multimodal gating and explicit abstention.

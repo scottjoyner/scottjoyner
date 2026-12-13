@@ -14,6 +14,8 @@ This is the public starting point for my work — a curated portfolio of code, t
 
 [**Selected public engineering contributions**](CONTRIBUTIONS.md) — revision-pinned examples of actual repository changes, including inference integration, resource accounting and evaluation reliability.
 
+**Research Lab 007 — reasoning receipt verification:** [interactive demonstration](docs/receipt.html) · [methods](RECEIPT_LAB.md) · [pinned fixture](docs/receipt-fixture.json). Distinguish SHA-256 Merkle inclusion from independent arithmetic correctness.
+
 **Research Lab 006 — multimodal temporal association:** [interactive experiment](docs/temporal.html) · [methods](TEMPORAL_LAB.md) · [receipts](docs/temporal-results.json). Compare raw nearest time, calibrated nearest time and multimodal association with abstention over 288 fictional scenarios.
 
 **Research Lab 005 — verified learning from failures:** [interactive experiment](docs/learning.html) · [methods](LEARNING_LAB.md) · [receipts](docs/learning-results.json). Compare raw, success-only and verified corrective training examples on matched synthetic held-out episodes.

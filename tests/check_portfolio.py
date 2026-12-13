@@ -101,6 +101,11 @@ def main():
     assert len(temporal["totals"]) == 9
     assert len(temporal["overlap"]["rows"]) == 96
     assert temporal["overlap"]["checks"] == 1344
+    receipt = json.loads((DOCS / "receipt-fixture.json").read_text(encoding="utf-8"))
+    assert receipt == read_data("receipt-data.js", "RECEIPT_FIXTURE")
+    assert len(receipt["records"]) == 4 and len(receipt["leaves"]) == 4
+    assert re.fullmatch(r"[0-9a-f]{64}", receipt["root"])
+    assert receipt["expected"].count("SEMANTIC_FAILURE") == 1
     print(f"PASS: {len(pages)} pages, {count} local references, {len(projects)} projects, 747 research records")
 if __name__ == "__main__":
     main()

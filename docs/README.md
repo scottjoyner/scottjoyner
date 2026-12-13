@@ -37,3 +37,5 @@ Open `allocation.html` for the static assignment experiment. See [methods](../AL
 Open `learning.html` for the verified correction experiment. See [methods](../LEARNING_LAB.md).
 
 Open `temporal.html` for clock calibration and multimodal association. See [methods](../TEMPORAL_LAB.md).
+
+Open `receipt.html` on HTTPS or localhost for the reasoning receipt verifier. See [methods](../RECEIPT_LAB.md).
