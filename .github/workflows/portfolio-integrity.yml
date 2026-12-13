@@ -26,7 +26,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Validate website and research references
-        run: python3 tests/check_portfolio.py
+        run: |
+          python3 tests/check_portfolio.py
+          python3 tests/check_paired.py
       - name: Parse browser scripts
         run: |
           for file in docs/*.js; do node --check "$file"; done

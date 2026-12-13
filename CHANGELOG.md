@@ -2,6 +2,11 @@
 
 [Home](README.md)
 
+## 2026-12-12 — Research report 001
+
+- Added an exploratory research synthesis and four freshly calculated paired seed comparisons with 10,000 bootstrap replicates each.
+- Published per-seed deltas, pinned input artifacts and independent Python replay; no new model inference or peer-review claim.
+
 ## 2026-12-12 — Unified research evidence registry
 
 - Indexed nine laboratories, 27 revision-pinned artifacts and twelve directly retrieved public project source files.
