@@ -10,6 +10,8 @@ This is the public starting point for my work — a curated portfolio of code, t
 
 ## Start here
 
+**Research Lab 003 — evidence decisions:** [browser lab source](docs/graph.html) · [decision contract and tests](GRAPH_LAB.md) · [synthetic receipts](docs/graph-results.json). Seven fictional scenarios demonstrate independent-source counting, conflict, stale data, budgeted acquisition and abstention.
+
 **Research Lab 002 — representation geometry:** [interactive explorer source](docs/geometry.html) · [mathematical methods](GEOMETRY_LAB.md) · [regression tests](tests/geometry.test.cjs). Explore 625 reported records from the 1,200-prompt compact-model study, then test linear CKA invariance using a deterministic synthetic experiment.
 
 **Research Lab 001 — vector retrieval:** [runnable browser lab source](docs/lab.html) · [methods and reproduction](LAB.md) · [deterministic algorithm tests](tests/lab.test.cjs). Explore 50 recorded retrieval trials and 72 concurrency groups or generate a new synthetic experiment with an adjustable shortlist. No private data or model endpoint required.

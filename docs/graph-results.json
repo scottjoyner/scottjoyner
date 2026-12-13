@@ -1,0 +1,281 @@
+{
+  "kind": "synthetic_deterministic_logic",
+  "date": "2026-12-12",
+  "assertions": 414,
+  "combinations": 80,
+  "fixtures": [
+    {
+      "id": "corroborated",
+      "total": 6,
+      "expected": "SUPPORTED",
+      "full": {
+        "status": "SUPPORTED",
+        "positive": [
+          "inspection",
+          "registry"
+        ],
+        "negative": [],
+        "observedStatus": "SUPPORTED",
+        "spent": 6,
+        "remaining": 0,
+        "selected": [
+          "C",
+          "B",
+          "A"
+        ],
+        "unseen": []
+      },
+      "partial": {
+        "status": "UNRESOLVED",
+        "positive": [
+          "inspection",
+          "registry"
+        ],
+        "negative": [],
+        "observedStatus": "SUPPORTED",
+        "spent": 4,
+        "remaining": 1,
+        "selected": [
+          "C",
+          "B"
+        ],
+        "unseen": [
+          "A"
+        ]
+      }
+    },
+    {
+      "id": "duplicate",
+      "total": 4,
+      "expected": "UNRESOLVED",
+      "full": {
+        "status": "UNRESOLVED",
+        "positive": [
+          "registry"
+        ],
+        "negative": [],
+        "observedStatus": "UNRESOLVED",
+        "spent": 4,
+        "remaining": 0,
+        "selected": [
+          "A",
+          "C",
+          "B"
+        ],
+        "unseen": []
+      },
+      "partial": {
+        "status": "UNRESOLVED",
+        "positive": [
+          "registry"
+        ],
+        "negative": [],
+        "observedStatus": "UNRESOLVED",
+        "spent": 2,
+        "remaining": 1,
+        "selected": [
+          "A",
+          "C"
+        ],
+        "unseen": [
+          "B"
+        ]
+      }
+    },
+    {
+      "id": "conflict",
+      "total": 6,
+      "expected": "CONFLICT",
+      "full": {
+        "status": "CONFLICT",
+        "positive": [
+          "inspection",
+          "registry"
+        ],
+        "negative": [
+          "audit"
+        ],
+        "observedStatus": "CONFLICT",
+        "spent": 6,
+        "remaining": 0,
+        "selected": [
+          "A",
+          "B",
+          "C"
+        ],
+        "unseen": []
+      },
+      "partial": {
+        "status": "UNRESOLVED",
+        "positive": [
+          "inspection",
+          "registry"
+        ],
+        "negative": [],
+        "observedStatus": "SUPPORTED",
+        "spent": 3,
+        "remaining": 1,
+        "selected": [
+          "A",
+          "B"
+        ],
+        "unseen": [
+          "C"
+        ]
+      }
+    },
+    {
+      "id": "stale",
+      "total": 5,
+      "expected": "SUPPORTED",
+      "full": {
+        "status": "SUPPORTED",
+        "positive": [
+          "inspection",
+          "registry"
+        ],
+        "negative": [],
+        "observedStatus": "SUPPORTED",
+        "spent": 5,
+        "remaining": 0,
+        "selected": [
+          "C",
+          "A",
+          "B"
+        ],
+        "unseen": []
+      },
+      "partial": {
+        "status": "UNRESOLVED",
+        "positive": [
+          "registry"
+        ],
+        "negative": [],
+        "observedStatus": "UNRESOLVED",
+        "spent": 3,
+        "remaining": 1,
+        "selected": [
+          "C",
+          "A"
+        ],
+        "unseen": [
+          "B"
+        ]
+      }
+    },
+    {
+      "id": "negative",
+      "total": 5,
+      "expected": "REFUTED",
+      "full": {
+        "status": "REFUTED",
+        "positive": [],
+        "negative": [
+          "inspection",
+          "registry"
+        ],
+        "observedStatus": "REFUTED",
+        "spent": 5,
+        "remaining": 0,
+        "selected": [
+          "C",
+          "B",
+          "A"
+        ],
+        "unseen": []
+      },
+      "partial": {
+        "status": "UNRESOLVED",
+        "positive": [],
+        "negative": [
+          "inspection",
+          "registry"
+        ],
+        "observedStatus": "REFUTED",
+        "spent": 3,
+        "remaining": 1,
+        "selected": [
+          "C",
+          "B"
+        ],
+        "unseen": [
+          "A"
+        ]
+      }
+    },
+    {
+      "id": "missing",
+      "total": 3,
+      "expected": "UNRESOLVED",
+      "full": {
+        "status": "UNRESOLVED",
+        "positive": [],
+        "negative": [],
+        "observedStatus": "UNRESOLVED",
+        "spent": 3,
+        "remaining": 0,
+        "selected": [
+          "A",
+          "B"
+        ],
+        "unseen": []
+      },
+      "partial": {
+        "status": "UNRESOLVED",
+        "positive": [],
+        "negative": [],
+        "observedStatus": "UNRESOLVED",
+        "spent": 1,
+        "remaining": 1,
+        "selected": [
+          "A"
+        ],
+        "unseen": [
+          "B"
+        ]
+      }
+    },
+    {
+      "id": "self-conflict",
+      "total": 4,
+      "expected": "CONFLICT",
+      "full": {
+        "status": "CONFLICT",
+        "positive": [
+          "inspection",
+          "registry"
+        ],
+        "negative": [
+          "registry"
+        ],
+        "observedStatus": "CONFLICT",
+        "spent": 4,
+        "remaining": 0,
+        "selected": [
+          "A",
+          "C",
+          "B"
+        ],
+        "unseen": []
+      },
+      "partial": {
+        "status": "UNRESOLVED",
+        "positive": [
+          "inspection",
+          "registry"
+        ],
+        "negative": [],
+        "observedStatus": "SUPPORTED",
+        "spent": 2,
+        "remaining": 1,
+        "selected": [
+          "A",
+          "C"
+        ],
+        "unseen": [
+          "B"
+        ]
+      }
+    }
+  ]
+}

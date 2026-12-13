@@ -2,6 +2,12 @@
 
 [Home](README.md)
 
+## 2026-12-12 — Provenance-aware evidence lab
+
+- Added a deterministic evidence acquisition and decision demonstration, seven synthetic cases and regression tests.
+- Recorded 414 passed JavaScript assertions across 80 budget/policy/scenario combinations.
+- Preserved the existing geometry, retrieval and portfolio verification work; no private graph engine or LLM performance claims are made.
+
 ## 2026-12-12 — Representation geometry lab
 
 - Added 625 source-pinned geometry records, with model-pair, layer, metric and domain controls.
