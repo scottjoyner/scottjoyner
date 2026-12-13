@@ -10,6 +10,8 @@ This is the public starting point for my work — a curated portfolio of code, t
 
 ## Start here
 
+**[Native precision-budget study](NATIVE_PRECISION.md)** — 80 synthetic fixtures distinguish input rounding from accumulation error; compensated FP32 met the 1e-7 budget in all observed fixtures.
+
 **[Parallel native scoring extension](NATIVE_PARALLEL.md)** — matched OpenMP teams, 480 numerical comparisons and 270 raw timing samples, including negative scaling results.
 
 **[Research report 002 — shared native normalization](RESEARCH_REPORT_002.md)** — stronger scalar baseline, 512 reference comparisons and 12 measured configurations; sharding is not consistently faster.

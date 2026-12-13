@@ -1,0 +1,85 @@
+{
+  "kind": "fp32_input_precision_sweep_summary",
+  "date": "2026-12-12",
+  "environment": "isolated Linux research container; not fleet hardware",
+  "compiler": "gcc (Debian 14.2.0-19) 14.2.0",
+  "fixture_count": 80,
+  "comparisons": 1280,
+  "invalid_cases": 26,
+  "max_input_rounding_error": 4.089028267937679,
+  "source_blobs": {
+    "native/scoring_precision.c": "f357eb3721c9e7b1e9b1e70f41782f3c8ea6f3fb",
+    "tests/check_precision.py": "040de296b2eae9c29a5e659b5fddfd9999c3a6ff"
+  },
+  "summary": {
+    "fp32_naive": {
+      "max_error": 0.0107940905641968,
+      "pass_counts": {
+        "1e-07": 27,
+        "1e-06": 36,
+        "1e-05": 48,
+        "0.0001": 60
+      }
+    },
+    "fp32_compensated": {
+      "max_error": 6.736468094459269e-8,
+      "pass_counts": {
+        "1e-07": 80,
+        "1e-06": 80,
+        "1e-05": 80,
+        "0.0001": 80
+      }
+    },
+    "fp64_sum_expf": {
+      "max_error": 1.732360033201985e-8,
+      "pass_counts": {
+        "1e-07": 80,
+        "1e-06": 80,
+        "1e-05": 80,
+        "0.0001": 80
+      }
+    },
+    "fp64_sum_exp": {
+      "max_error": 1.8623325104272226e-11,
+      "pass_counts": {
+        "1e-07": 80,
+        "1e-06": 80,
+        "1e-05": 80,
+        "0.0001": 80
+      }
+    }
+  },
+  "max_error_by_distribution": {
+    "dominant_first": {
+      "fp32_naive": 0.0107940905641968,
+      "fp32_compensated": 5.081758303049355e-8,
+      "fp64_sum_expf": 2.4895335966335086e-10,
+      "fp64_sum_exp": 1.8623325104272226e-11
+    },
+    "equal": {
+      "fp32_naive": 0,
+      "fp32_compensated": 0,
+      "fp64_sum_expf": 0,
+      "fp64_sum_exp": 0
+    },
+    "large_shift": {
+      "fp32_naive": 0.0003933645149629683,
+      "fp32_compensated": 4.639103678982792e-8,
+      "fp64_sum_expf": 5.243805389909539e-12,
+      "fp64_sum_exp": 8.597567102697212e-13
+    },
+    "ordinary": {
+      "fp32_naive": 0.00020307820753373562,
+      "fp32_compensated": 3.857764241388395e-8,
+      "fp64_sum_expf": 3.757447686325577e-9,
+      "fp64_sum_exp": 3.552713678800501e-14
+    },
+    "wide": {
+      "fp32_naive": 0.000002709742602746701,
+      "fp32_compensated": 6.736468094459269e-8,
+      "fp64_sum_expf": 1.732360033201985e-8,
+      "fp64_sum_exp": 7.105427357601002e-15
+    }
+  },
+  "limitations": "Summary of one executed sweep. Per-fixture rows emitted by reproduction script, not archived here. No timing measurements or production qualification. Counts are fixture maxima across four target positions, not independent target trials."
+}

@@ -54,3 +54,7 @@ The receipt records the exact Git blob IDs of all three executed source files. T
 ## Parallel extension
 
 [Matched OpenMP teams](NATIVE_PARALLEL.md) extends the scalar comparison with parallel global and sharded reductions, raw timing samples and negative scaling evidence.
+
+## Precision extension
+
+[Precision budgets](NATIVE_PRECISION.md) separates FP32 representation loss from exponential and accumulation error across four numerical modes.

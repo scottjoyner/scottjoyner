@@ -2,6 +2,12 @@
 
 [Home](README.md)
 
+## 2026-12-12 — Native numerical precision budgets
+
+- Executed 1,280 target comparisons and 26 rejection checks across four accumulation/exponential modes.
+- Published error-budget summary and reproduction script, separating input rounding from numerical computation.
+- Extended CI with the precision sweep; preserved the concurrent resource-planning laboratory and registry.
+
 ## 2026-12-12 — Verified intelligence economics
 
 - Added an integrated graph workload with calibration-separated budget allocation, five policies, path verification and deterministic replay.
