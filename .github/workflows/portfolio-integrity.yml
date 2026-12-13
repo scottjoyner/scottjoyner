@@ -6,6 +6,9 @@ on:
       - 'tests/**'
       - 'native/**'
       - 'research/**'
+      - 'engine/**'
+      - 'examples/**'
+      - 'package.json'
       - 'README.md'
       - '.github/workflows/portfolio-integrity.yml'
   pull_request:
@@ -14,6 +17,9 @@ on:
       - 'tests/**'
       - 'native/**'
       - 'research/**'
+      - 'engine/**'
+      - 'examples/**'
+      - 'package.json'
       - 'README.md'
       - '.github/workflows/portfolio-integrity.yml'
   workflow_dispatch:
@@ -34,6 +40,16 @@ jobs:
         run: python3 tests/test_qualify.py
       - name: Run full reproducibility manifest
         run: python3 research/qualify.py --output qualification.json
+      - name: Pack and install offline smoke test
+        run: |
+          pkg_dir=$(mktemp -d)
+          npm pack --pack-destination "$pkg_dir"
+          cp examples/engine-request.json "$pkg_dir/request.json"
+          cd "$pkg_dir"
+          npm install --offline --ignore-scripts --no-audit --no-fund ./scottjoyner-verified-graph-research-0.1.0.tgz
+          ./node_modules/.bin/verified-graph --version
+          ./node_modules/.bin/verified-graph run request.json > receipt.json
+          ./node_modules/.bin/verified-graph verify request.json receipt.json
       - name: Upload qualification report
         if: always()
         uses: actions/upload-artifact@v4

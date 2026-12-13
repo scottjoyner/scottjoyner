@@ -2,6 +2,11 @@
 
 [Home](README.md)
 
+## 2026-12-12 — Integrated graph research engine
+
+- Added local package 0.1.0, stable request/receipt interface, CLI, bounded execution and deterministic verification.
+- Extended qualification to 16 suites and added offline package installation smoke testing.
+
 ## 2026-12-12 — Unified qualification entry point
 
 - Added a bounded fail-closed 15-suite runner, machine-readable manifest, regression tests and reproduction instructions.

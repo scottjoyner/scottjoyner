@@ -120,6 +120,14 @@
       "args": [
         "tests/check_precision.py"
       ]
+    },
+    {
+      "id": "engine",
+      "category": "integrated graph engine",
+      "program": "node",
+      "args": [
+        "tests/engine.test.cjs"
+      ]
     }
   ],
   "scope": "Fixed repository-local commands; no inference endpoints, external data or runtime downloads. Native tests may execute local CPU microbenchmarks."

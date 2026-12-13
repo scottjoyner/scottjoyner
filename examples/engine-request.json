@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "policy": "uniform-bidirectional",
+  "budget": 24,
+  "tasks": [
+    {
+      "id": "reachable",
+      "priority": 5,
+      "graph": {
+        "nodes": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "edges": [
+          {
+            "id": "e1",
+            "from": "A",
+            "to": "B"
+          },
+          {
+            "id": "e2",
+            "from": "B",
+            "to": "C"
+          },
+          {
+            "id": "e3",
+            "from": "A",
+            "to": "D"
+          }
+        ],
+        "source": "A",
+        "target": "C"
+      }
+    },
+    {
+      "id": "also-reachable",
+      "priority": 2,
+      "graph": {
+        "nodes": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "edges": [
+          {
+            "id": "e1",
+            "from": "A",
+            "to": "B"
+          },
+          {
+            "id": "e2",
+            "from": "B",
+            "to": "C"
+          },
+          {
+            "id": "e3",
+            "from": "A",
+            "to": "D"
+          }
+        ],
+        "source": "A",
+        "target": "D"
+      }
+    },
+    {
+      "id": "unreachable",
+      "priority": 3,
+      "graph": {
+        "nodes": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "edges": [
+          {
+            "id": "e1",
+            "from": "A",
+            "to": "B"
+          },
+          {
+            "id": "e2",
+            "from": "B",
+            "to": "C"
+          },
+          {
+            "id": "e3",
+            "from": "A",
+            "to": "D"
+          }
+        ],
+        "source": "D",
+        "target": "C"
+      }
+    }
+  ]
+}

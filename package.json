@@ -1,0 +1,24 @@
+{
+  "name": "@scottjoyner/verified-graph-research",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bounded directed graph retrieval, calibrated resource planning and independently checked path receipts",
+  "main": "engine/index.cjs",
+  "bin": {
+    "verified-graph": "engine/cli.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "engine/",
+    "examples/engine-request.json",
+    "docs/adaptive-core.js",
+    "research/economics.cjs",
+    "ENGINE.md"
+  ],
+  "scripts": {
+    "test": "node tests/engine.test.cjs"
+  },
+  "license": "UNLICENSED"
+}
