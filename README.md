@@ -10,6 +10,8 @@ This is the public starting point for my work — a curated portfolio of code, t
 
 ## Start here
 
+**[Flagship engineering dossiers](FLAGSHIPS.md)** — inspect the concrete public source behind Magnitude receipt integration, Strata resource accounting, Agent Harness evaluation integrity and native-engine regression contracts. [Web edition](docs/flagships.html) · [Machine-readable evidence](docs/flagships.json).
+
 [**Selected public engineering contributions**](CONTRIBUTIONS.md) — revision-pinned examples of actual repository changes, including inference integration, resource accounting and evaluation reliability.
 
 **Research Lab 003 — evidence decisions:** [browser lab source](docs/graph.html) · [decision contract and tests](GRAPH_LAB.md) · [synthetic receipts](docs/graph-results.json). Seven fictional scenarios demonstrate independent-source counting, conflict, stale data, budgeted acquisition and abstention.

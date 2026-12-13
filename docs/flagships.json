@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-12",
+  "maintainer": "Scott Joyner",
+  "scope": "Selected public source contributions, not a complete authorship or performance record.",
+  "dossiers": [
+    {
+      "id": "magnitude-receipts",
+      "title": "Durable inference evidence: Magnitude × AssistX",
+      "area": "Inference integration",
+      "repository": "auto-assist",
+      "revision": "098099412fd5ef1d21d83ef5f1385e12399d621e",
+      "problem": "A completed inference request is not the same as an independently accepted engineering result. Historical execution observations need durable, unambiguous identity and replay behavior.",
+      "approach": "The public integration documents a dedicated observation-ingestion boundary, unique receipt identity, immutable payload verification and acknowledgement after a durable commit. It explicitly separates historical observation from runtime admission and acceptance.",
+      "evidence": "A revision-pinned design document and committed integration, schema migration and tests. The documentation specifies replay and conflicting-payload behavior.",
+      "limit": "No new integration test, live delivery, performance result or native Magnitude engine qualification is claimed here.",
+      "artifacts": [
+        {
+          "label": "Design and release boundary",
+          "path": "docs/magnitude-publisher.md",
+          "blob": "68f35ce2f0a7342579cee14ef01bd4e5828970fe",
+          "url": "https://github.com/scottjoyner/auto-assist/blob/098099412fd5ef1d21d83ef5f1385e12399d621e/docs/magnitude-publisher.md"
+        },
+        {
+          "label": "Observation tests",
+          "path": "tests/test_magnitude_execution_observations.py",
+          "blob": null,
+          "url": "https://github.com/scottjoyner/auto-assist/blob/098099412fd5ef1d21d83ef5f1385e12399d621e/tests/test_magnitude_execution_observations.py"
+        }
+      ],
+      "commit": "https://github.com/scottjoyner/auto-assist/commit/098099412fd5ef1d21d83ef5f1385e12399d621e",
+      "evidence_class": "public source inspected; execution not independently rerun"
+    },
+    {
+      "id": "strata-capacity",
+      "title": "Resource accounting: Strata × AssistX",
+      "area": "Resource-aware inference",
+      "repository": "auto-assist",
+      "revision": "688d045f2281a0635130f50bea3d38ae7f05aa39",
+      "problem": "A model being loaded, a request being in flight and a slot being occupied are distinct observations. Treating them as equivalent can produce inaccurate capacity estimates.",
+      "approach": "The public change distinguishes in-flight requests from occupied execution slots. Regression fixtures exercise consistent and inconsistent runtime observations and keep configured capacity, observed capacity and admission separate.",
+      "evidence": "The commit message reports 84 focused regression tests passed; the pinned test source provides concrete examples of the decision contract.",
+      "limit": "The 84-test result is commit-reported, not independently rerun here. No live availability or end-to-end performance claim.",
+      "artifacts": [
+        {
+          "label": "Regression fixtures",
+          "path": "tests/test_native_runtime_slot_observation.py",
+          "blob": "7e16bba93dbb953c3097578f3309ac8badac7f57",
+          "url": "https://github.com/scottjoyner/auto-assist/blob/688d045f2281a0635130f50bea3d38ae7f05aa39/tests/test_native_runtime_slot_observation.py"
+        }
+      ],
+      "commit": "https://github.com/scottjoyner/auto-assist/commit/688d045f2281a0635130f50bea3d38ae7f05aa39",
+      "evidence_class": "public source inspected; execution not independently rerun"
+    },
+    {
+      "id": "agent-fixtures",
+      "title": "Evaluation integrity: Agent Harness",
+      "area": "Evaluation engineering",
+      "repository": "agent-harness",
+      "revision": "a98c03d2860b4ce0c838b8d2b2c29a07995a75a5",
+      "problem": "Benchmark results lose meaning when the intended test inventory silently diverges from what the harness actually enumerates.",
+      "approach": "The public change rejects duplicate fixture registry entries and adds regression coverage. It forms part of a broader effort to keep evaluation artifacts attributable to actual test definitions rather than informal labels.",
+      "evidence": "Pinned test source and a commit listing changes to the registry helper and its tests.",
+      "limit": "Offline fixture/schema correctness does not establish model accuracy, live service behavior or performance.",
+      "artifacts": [
+        {
+          "label": "Offline regression suite",
+          "path": "tests/test_mcp_smoke.py",
+          "blob": "7afd8e633cc4c8496ee6abf9a0f6b2fc02bd44c1",
+          "url": "https://github.com/scottjoyner/agent-harness/blob/a98c03d2860b4ce0c838b8d2b2c29a07995a75a5/tests/test_mcp_smoke.py"
+        }
+      ],
+      "commit": "https://github.com/scottjoyner/agent-harness/commit/a98c03d2860b4ce0c838b8d2b2c29a07995a75a5",
+      "evidence_class": "public source inspected; execution not independently rerun"
+    },
+    {
+      "id": "neutronstar-contract",
+      "title": "Native-engine regression contracts: Neutronstar fork",
+      "area": "Native systems engineering",
+      "repository": "neutronstar",
+      "revision": "d55dff967c71c15ede181adef7ef9be34fd763a0",
+      "problem": "A test that copies production decision logic can keep passing even after the real implementation changes.",
+      "approach": "The committed standalone C regression harness couples mirrored predicate tests to source-contract checks that detect drift from the production text. This makes the limitations of isolated predicate testing explicit.",
+      "evidence": "Revision-pinned C harness covering context-accounting and stream-rendering decision predicates, with source-text guard.",
+      "limit": "This is a contribution in an upstream fork, not authorship of the upstream engine. No GPU throughput, model quality or full engine execution was measured here.",
+      "artifacts": [
+        {
+          "label": "Source-guarded C harness",
+          "path": "tests/r65_predicate_contract.c",
+          "blob": "9dcdbbacc25ceb57909632caf3d4d0b5c9de9c34",
+          "url": "https://github.com/scottjoyner/neutronstar/blob/d55dff967c71c15ede181adef7ef9be34fd763a0/tests/r65_predicate_contract.c"
+        }
+      ],
+      "commit": "https://github.com/scottjoyner/neutronstar/commit/d55dff967c71c15ede181adef7ef9be34fd763a0",
+      "evidence_class": "public source inspected; execution not independently rerun"
+    }
+  ]
+}

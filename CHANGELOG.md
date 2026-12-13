@@ -2,6 +2,12 @@
 
 [Home](README.md)
 
+## 2026-12-12 — Flagship engineering evidence
+
+- Added four source-pinned engineering dossiers, a web edition and a machine-readable evidence catalog.
+- Connected actual integration and test changes to the portfolio narrative without publishing private project information.
+- Extended offline integrity checks for the dossier catalog and revision references.
+
 ## 2026-12-12 — Provenance-aware evidence lab
 
 - Added a deterministic evidence acquisition and decision demonstration, seven synthetic cases and regression tests.

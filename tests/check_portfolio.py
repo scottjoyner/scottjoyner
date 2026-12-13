@@ -68,6 +68,20 @@ def main():
     for fixture in graph["fixtures"]:
         assert fixture["full"]["status"] == fixture["expected"]
         assert fixture["partial"]["status"] == "UNRESOLVED"
+    flagships = json.loads((DOCS / "flagships.json").read_text(encoding="utf-8"))["dossiers"]
+    flagship_page = (DOCS / "flagships.html").read_text(encoding="utf-8")
+    assert len(flagships) == 4 and len({d["id"] for d in flagships}) == 4
+    for dossier in flagships:
+        revision = dossier["revision"]
+        assert re.fullmatch(r"[0-9a-f]{40}", revision)
+        assert dossier["commit"].endswith("/commit/" + revision)
+        assert dossier["commit"] in flagship_page
+        assert dossier["limit"] and dossier["evidence_class"]
+        for artifact in dossier["artifacts"]:
+            assert "/blob/" + revision + "/" in artifact["url"]
+            assert artifact["url"] in flagship_page
+            if artifact["blob"] is not None:
+                assert re.fullmatch(r"[0-9a-f]{40}", artifact["blob"])
     print(f"PASS: {len(pages)} pages, {count} local references, {len(projects)} projects, 747 research records")
 if __name__ == "__main__":
     main()
