@@ -25,3 +25,14 @@ The sweep executed 320 assertions for count integrity, correction accounting and
 Reproduce with `node tests/learning.test.cjs`. For browser preview, run `python3 -m http.server 8000 --directory docs` and open learning.html.
 
 Related public source: [Auto-Finetune](https://github.com/scottjoyner/auto-finetune), [Agent Harness](https://github.com/scottjoyner/agent-harness).
+
+## Matched-example-count control
+
+For each seed, eight deterministic subsets of verified examples are sampled without replacement, each matching the success-only example count. Original training order is restored after sampling. The same perceptron and evaluation episodes are used. This controls training-example count, while the correction pool still depends on the idealized oracle. Repeated held-out episodes across subsets are not independent observations.
+
+| Policy | Standard accuracy | Shifted accuracy |
+| --- | ---: | ---: |
+| Success only | 49.85% | 39.28% |
+| Verified, matched count | 62.47% | 57.64% |
+
+512 matched subset runs and 1536 subset checks. The complete per-seed control receipts are in the same JSON artifact.

@@ -92,6 +92,9 @@ def main():
     assert len(learning["rows"]) == 64 and learning["checks"] == 320
     for policy in learning["totals"].values():
         assert policy["standard"]["total"] == policy["shift"]["total"] == 4096
+    assert learning["matched_count"]["repeats"] == 8
+    assert len(learning["matched_count"]["rows"]) == 64
+    assert learning["matched_count"]["checks"] == 1536
     print(f"PASS: {len(pages)} pages, {count} local references, {len(projects)} projects, 747 research records")
 if __name__ == "__main__":
     main()

@@ -6,6 +6,7 @@
 
 - Added a deterministic four-class learning experiment, three data admission policies, disjoint evaluation episodes and shifted-class evaluation.
 - Recorded 64 matched seed receipts and extended CI with reproducibility checks.
+- Added 512 equal-example-count subset runs to control for training sample count.
 
 ## 2026-12-12 — Resource-aware inference lab
 
