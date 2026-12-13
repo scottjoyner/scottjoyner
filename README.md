@@ -10,6 +10,8 @@ This is the public starting point for my work — a curated portfolio of code, t
 
 ## Start here
 
+**Research Lab 002 — representation geometry:** [interactive explorer source](docs/geometry.html) · [mathematical methods](GEOMETRY_LAB.md) · [regression tests](tests/geometry.test.cjs). Explore 625 reported records from the 1,200-prompt compact-model study, then test linear CKA invariance using a deterministic synthetic experiment.
+
 **Research Lab 001 — vector retrieval:** [runnable browser lab source](docs/lab.html) · [methods and reproduction](LAB.md) · [deterministic algorithm tests](tests/lab.test.cjs). Explore 50 recorded retrieval trials and 72 concurrency groups or generate a new synthetic experiment with an adjustable shortlist. No private data or model endpoint required.
 
 **Portfolio website source:** [browse the static site](docs/index.html) · [professional brief](docs/profile.html) · [project catalog (JSON)](docs/projects.json) · [preview and publishing instructions](docs/README.md). Website hosting status is separate from the published repository source.

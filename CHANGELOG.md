@@ -2,6 +2,12 @@
 
 [Home](README.md)
 
+## 2026-12-12 — Representation geometry lab
+
+- Added 625 source-pinned geometry records, with model-pair, layer, metric and domain controls.
+- Added a deterministic linear CKA experiment and regression tests for invariance and invalid inputs.
+- Kept reported model results distinct from the synthetic mathematical demonstration.
+
 ## 2026-12-12 — Research lab and flagship narrative
 
 - Added an interactive historical evidence explorer with 50 retrieval trials and 72 concurrency groups, pinned to original Git blobs.

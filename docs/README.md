@@ -27,3 +27,5 @@ The professional brief intentionally does not invent job titles, employment date
 ## Research laboratory
 
 Open `lab.html` in the local preview to explore recorded measurements and run a deterministic synthetic retrieval demonstration. See [methods](../LAB.md). The public lab does not execute models or access private records.
+
+Open `geometry.html` for the compact-model geometry explorer and synthetic CKA demonstration. See [methods](../GEOMETRY_LAB.md). Run `node tests/geometry.test.cjs` from the repository root for mathematical and data validation.

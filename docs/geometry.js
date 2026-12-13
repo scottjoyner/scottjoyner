@@ -1,0 +1,20 @@
+"use strict";
+const $=id=>document.getElementById(id),data=GEOMETRY_DATA;
+const keys=["cka","rsa_spearman","knn_overlap","procrustes_residual"];
+const labels={cka:"CKA",rsa_spearman:"RSA Spearman",knn_overlap:"KNN overlap",procrustes_residual:"Procrustes residual"};
+const fmt=(n)=>Number(n).toFixed(4);
+const pairKey=r=>r.model_a+"|"+r.model_b;
+const layers=[...new Set(data.pairs.map(r=>r.layer))].sort((a,b)=>Number(a.split("_")[1])-Number(b.split("_")[1]));
+function option(el,value,label){const o=document.createElement("option");o.value=value;o.textContent=label;el.append(o);}
+function row(body,values){const tr=document.createElement("tr");for(const v of values){const td=document.createElement("td");td.textContent=v;tr.append(td);}body.append(tr);}
+for(const r of data.pairs.filter(r=>r.layer===layers[0]))option($("pair"),pairKey(r),data.models[r.model_a]+" / "+data.models[r.model_b]);
+for(const layer of layers)option($("layer"),layer,layer.replace("_"," "));
+for(const k of keys)option($("metric"),k,labels[k]);
+$("pair").value="qwen2_5_0_5b_instruct|qwen3_0_6b";
+function plotBars(rows,metric){const target=$("bars");target.replaceChildren();for(const r of rows){const line=document.createElement("div");line.className="geo-bar-row";const label=document.createElement("span");label.textContent=r.layer.replace("_"," ");const track=document.createElement("div");track.className="geo-track";const fill=document.createElement("span");fill.className="geo-fill";const max=Math.max(...rows.map(x=>Math.abs(x[metric])),metric==="procrustes_residual"?0.000001:1);fill.style.width=(Math.abs(r[metric])/max*100)+"%";track.append(fill);const value=document.createElement("strong");value.textContent=fmt(r[metric]);line.append(label,track,value);target.append(line);}}
+function archive(){const pair=$("pair").value,layer=$("layer").value,metric=$("metric").value;const rows=data.pairs.filter(r=>pairKey(r)===pair).sort((a,b)=>layers.indexOf(a.layer)-layers.indexOf(b.layer));plotBars(rows,metric);$("metric-label").textContent=labels[metric]+" by recorded layer"+(metric==="procrustes_residual"?" (bar scale relative to selected pair)":"");const out=$("pair-rows");out.replaceChildren();for(const r of rows){const b=data.bootstrap.find(x=>pairKey(x)===pair&&x.layer===r.layer&&x.metric===metric);row(out,[r.layer,fmt(r[metric]),b?fmt(b.ci_low)+" – "+fmt(b.ci_high):"not recorded",b?b.n_boot:"—"]);}const body=$("domain-rows");body.replaceChildren();for(const r of data.domains.filter(r=>pairKey(r)===pair&&r.layer===layer).sort((a,b)=>a.domain.localeCompare(b.domain)))row(body,[r.domain.replaceAll("_"," "),...keys.map(k=>fmt(r[k]))]);const p=data.permutation.find(r=>pairKey(r)===pair&&r.layer===layer);$("permutation").textContent=p?"Recorded domain-variance CKA permutation p = "+fmt(p.p_value)+" ("+p.n_perm+" permutations); unadjusted, not proof of a general effect.":"";const health=$("health-rows");health.replaceChildren();for(const r of data.health.filter(r=>r.layer===layer))row(health,[data.models[r.model],r.n,r.d,fmt(r.participation_ratio),fmt(r.anisotropy)]);}
+function draw(svg,points,color){svg.replaceChildren();const ns="http://www.w3.org/2000/svg",scale=100/Math.max(1,...points.flat().map(Math.abs));for(const p of points){const el=document.createElementNS(ns,"circle");el.setAttribute("cx",120+p[0]*scale);el.setAttribute("cy",120-p[1]*scale);el.setAttribute("r","3");el.setAttribute("fill",color);el.setAttribute("opacity",".8");svg.append(el);}}
+function experiment(){const angle=Number($("angle").value),stretch=Number($("stretch").value),noise=Number($("noise").value),r=synthetic(angle,stretch,noise);$("angle-val").textContent=angle+"°";$("stretch-val").textContent=stretch.toFixed(1)+"×";$("noise-val").textContent=noise.toFixed(2);$("cka-result").textContent=fmt(r.cka);draw($("source-points"),r.x,"#0d9488");draw($("target-points"),r.y,"#6366f1");}
+for(const id of ["pair","layer","metric"])$(id).addEventListener("change",archive);
+for(const id of ["angle","stretch","noise"])$(id).addEventListener("input",experiment);
+archive();experiment();
