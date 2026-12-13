@@ -35,3 +35,5 @@ Open `graph.html` for the provenance-aware evidence demonstration. Its synthetic
 Open `allocation.html` for the static assignment experiment. See [methods](../ALLOCATION_LAB.md).
 
 Open `learning.html` for the verified correction experiment. See [methods](../LEARNING_LAB.md).
+
+Open `temporal.html` for clock calibration and multimodal association. See [methods](../TEMPORAL_LAB.md).

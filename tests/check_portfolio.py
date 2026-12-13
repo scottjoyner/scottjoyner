@@ -95,6 +95,10 @@ def main():
     assert learning["matched_count"]["repeats"] == 8
     assert len(learning["matched_count"]["rows"]) == 64
     assert learning["matched_count"]["checks"] == 1536
+    temporal = json.loads((DOCS / "temporal-results.json").read_text(encoding="utf-8"))
+    assert temporal["kind"] == "synthetic_temporal_association"
+    assert len(temporal["rows"]) == 288 and temporal["checks"] == 3744
+    assert len(temporal["totals"]) == 9
     print(f"PASS: {len(pages)} pages, {count} local references, {len(projects)} projects, 747 research records")
 if __name__ == "__main__":
     main()

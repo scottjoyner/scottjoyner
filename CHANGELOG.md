@@ -2,6 +2,11 @@
 
 [Home](README.md)
 
+## 2026-12-12 — Multimodal temporal association
+
+- Added clock calibration, two nearest-time baselines, multimodal gating and explicit abstention.
+- Executed 288 matched synthetic scenarios with per-seed receipts, label-independence checks and CI replay.
+
 ## 2026-12-12 — Verified learning from failures
 
 - Added a deterministic four-class learning experiment, three data admission policies, disjoint evaluation episodes and shifted-class evaluation.

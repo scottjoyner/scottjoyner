@@ -35,3 +35,4 @@ jobs:
           node tests/graph.test.cjs
           node tests/allocation.test.cjs
           node tests/learning.test.cjs
+          node tests/temporal.test.cjs
