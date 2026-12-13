@@ -2,6 +2,11 @@
 
 [Home](README.md)
 
+## 2026-12-12 — Native inference scoring
+
+- Added a standalone C scoring kernel, independent Python reference and optional measured CPU microbenchmark.
+- Added a web explanation and CI qualification for stable full-vocabulary scoring.
+
 ## 2026-12-12 — Adaptive graph reasoning
 
 - Added fixed versus adaptive graph retrieval, edge-budget accounting and independent path verification.

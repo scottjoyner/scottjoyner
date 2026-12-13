@@ -1,0 +1,1 @@
+"use strict";const $=id=>document.getElementById(id);function render(){const n=Number($("vocab").value),k=Number($("targets").value);$("repeated").textContent=(2*n*k).toLocaleString();$("shared").textContent=(2*n).toLocaleString();$("ratio").textContent=k+"×";}for(const id of ["vocab","targets"])$(id).addEventListener("change",render);render();

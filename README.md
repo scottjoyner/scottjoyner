@@ -14,6 +14,8 @@ This is the public starting point for my work — a curated portfolio of code, t
 
 [**Selected public engineering contributions**](CONTRIBUTIONS.md) — revision-pinned examples of actual repository changes, including inference integration, resource accounting and evaluation reliability.
 
+**Research Lab 009 — native inference scoring:** [web explanation](docs/native.html) · [native C kernel](native/scoring.c) · [independent Python qualification](tests/check_native.py) · [methods](NATIVE_LAB.md). Stable sharded full-vocabulary normalization shared across arbitrary target tokens.
+
 **Research Lab 008 — adaptive graph reasoning:** [interactive experiment](docs/adaptive.html) · [methods](ADAPTIVE_LAB.md) · [receipts](docs/adaptive-results.json). Compare budgeted directed graph traversal with a fixed global scan and validate paths against acquired evidence.
 
 **Research Lab 007 — reasoning receipt verification:** [interactive demonstration](docs/receipt.html) · [methods](RECEIPT_LAB.md) · [pinned fixture](docs/receipt-fixture.json). Distinguish SHA-256 Merkle inclusion from independent arithmetic correctness.

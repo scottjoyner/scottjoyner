@@ -41,3 +41,5 @@ Open `temporal.html` for clock calibration and multimodal association. See [meth
 Open `receipt.html` on HTTPS or localhost for the reasoning receipt verifier. See [methods](../RECEIPT_LAB.md).
 
 Open `adaptive.html` for the bounded graph retrieval and proof experiment. See [methods](../ADAPTIVE_LAB.md).
+
+Open `native.html` for the native scoring explanation. Run `python3 tests/check_native.py --benchmark` from the repository root for native qualification and measured microbenchmarks.
