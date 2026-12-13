@@ -24,30 +24,20 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Validate website and research references
-        run: |
-          python3 tests/check_portfolio.py
-          python3 tests/check_paired.py
       - name: Parse browser scripts
         run: |
           for file in docs/*.js; do node --check "$file"; done
-      - name: Run numerical regression suites
-        run: |
-          node tests/lab.test.cjs
-          node tests/geometry.test.cjs
-          node tests/graph.test.cjs
-          node tests/allocation.test.cjs
-          node tests/learning.test.cjs
-          node tests/temporal.test.cjs
-          node tests/receipt.test.cjs
-          node tests/adaptive.test.cjs
-          node tests/economics.test.cjs
-      - name: Qualify native CPU scoring and benchmark
-        run: |
-          python3 tests/check_native.py --benchmark
-          python3 tests/check_native_baseline.py
-          python3 tests/check_parallel_scoring.py
-          python3 tests/check_precision.py
+      - name: Test qualification orchestrator
+        run: python3 tests/test_qualify.py
+      - name: Run full reproducibility manifest
+        run: python3 research/qualify.py --output qualification.json
+      - name: Upload qualification report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qualification-report
+          path: qualification.json
+          if-no-files-found: warn

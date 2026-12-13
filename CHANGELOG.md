@@ -2,6 +2,11 @@
 
 [Home](README.md)
 
+## 2026-12-12 — Unified qualification entry point
+
+- Added a bounded fail-closed 15-suite runner, machine-readable manifest, regression tests and reproduction instructions.
+- Added CI report generation while preserving native precision and previous research.
+
 ## 2026-12-12 — Native numerical precision budgets
 
 - Executed 1,280 target comparisons and 26 rejection checks across four accumulation/exponential modes.

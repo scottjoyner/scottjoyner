@@ -10,6 +10,8 @@ This is the public starting point for my work — a curated portfolio of code, t
 
 ## Start here
 
+**[Reproduce the portfolio](REPRODUCE.md)** — one command executes 15 qualification suites and produces a structured report with source revision, outcome and output digests. [Runner](research/qualify.py) · [Manifest](research/qualification.json).
+
 **[Native precision-budget study](NATIVE_PRECISION.md)** — 80 synthetic fixtures distinguish input rounding from accumulation error; compensated FP32 met the 1e-7 budget in all observed fixtures.
 
 **[Parallel native scoring extension](NATIVE_PARALLEL.md)** — matched OpenMP teams, 480 numerical comparisons and 270 raw timing samples, including negative scaling results.

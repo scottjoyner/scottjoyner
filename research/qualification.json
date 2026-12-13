@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "suites": [
+    {
+      "id": "portfolio",
+      "category": "static integrity",
+      "program": "python3",
+      "args": [
+        "tests/check_portfolio.py"
+      ]
+    },
+    {
+      "id": "paired",
+      "category": "statistical replay",
+      "program": "python3",
+      "args": [
+        "tests/check_paired.py"
+      ]
+    },
+    {
+      "id": "lab",
+      "category": "synthetic or historical replay",
+      "program": "node",
+      "args": [
+        "tests/lab.test.cjs"
+      ]
+    },
+    {
+      "id": "geometry",
+      "category": "synthetic or historical replay",
+      "program": "node",
+      "args": [
+        "tests/geometry.test.cjs"
+      ]
+    },
+    {
+      "id": "graph",
+      "category": "synthetic or historical replay",
+      "program": "node",
+      "args": [
+        "tests/graph.test.cjs"
+      ]
+    },
+    {
+      "id": "allocation",
+      "category": "synthetic or historical replay",
+      "program": "node",
+      "args": [
+        "tests/allocation.test.cjs"
+      ]
+    },
+    {
+      "id": "learning",
+      "category": "synthetic or historical replay",
+      "program": "node",
+      "args": [
+        "tests/learning.test.cjs"
+      ]
+    },
+    {
+      "id": "temporal",
+      "category": "synthetic or historical replay",
+      "program": "node",
+      "args": [
+        "tests/temporal.test.cjs"
+      ]
+    },
+    {
+      "id": "receipt",
+      "category": "synthetic or historical replay",
+      "program": "node",
+      "args": [
+        "tests/receipt.test.cjs"
+      ]
+    },
+    {
+      "id": "adaptive",
+      "category": "synthetic or historical replay",
+      "program": "node",
+      "args": [
+        "tests/adaptive.test.cjs"
+      ]
+    },
+    {
+      "id": "economics",
+      "category": "synthetic or historical replay",
+      "program": "node",
+      "args": [
+        "tests/economics.test.cjs"
+      ]
+    },
+    {
+      "id": "native",
+      "category": "compiled CPU numerical qualification",
+      "program": "python3",
+      "args": [
+        "tests/check_native.py"
+      ]
+    },
+    {
+      "id": "native-baseline",
+      "category": "compiled CPU comparison",
+      "program": "python3",
+      "args": [
+        "tests/check_native_baseline.py"
+      ]
+    },
+    {
+      "id": "native-parallel",
+      "category": "compiled CPU comparison",
+      "program": "python3",
+      "args": [
+        "tests/check_parallel_scoring.py"
+      ]
+    },
+    {
+      "id": "native-precision",
+      "category": "compiled CPU precision",
+      "program": "python3",
+      "args": [
+        "tests/check_precision.py"
+      ]
+    }
+  ],
+  "scope": "Fixed repository-local commands; no inference endpoints, external data or runtime downloads. Native tests may execute local CPU microbenchmarks."
+}

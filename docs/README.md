@@ -45,3 +45,5 @@ Open `adaptive.html` for the bounded graph retrieval and proof experiment. See [
 Open `native.html` for the native scoring explanation. Run `python3 tests/check_native.py --benchmark` from the repository root for native qualification and measured microbenchmarks.
 
 Open `economics.html` for the integrated budget allocation experiment. Run `node tests/economics.test.cjs` for executable qualification.
+
+For a structured qualification receipt across the full portfolio, see [reproduction instructions](../REPRODUCE.md).
