@@ -26,3 +26,16 @@ The adaptive algorithm assumes a prebuilt adjacency index. The demonstration bui
 Run `node tests/adaptive.test.cjs` to replay the sweep and proof checks, or `python3 -m http.server 8000 --directory docs` and open adaptive.html.
 
 Related: [evidence decision lab](GRAPH_LAB.md), [receipt verification lab](RECEIPT_LAB.md), [revision-pinned engineering dossiers](FLAGSHIPS.md). This is a toy reachability solver, not Magnitude or Strata source and not LLM reasoning.
+
+## Balanced indexed stress test
+
+96 new seeds (1001–1096), 48 nodes, random directed edges plus explicit source outgoing and target incoming distractors. Non-reachable cases prevent edges crossing from the first half to the second half. Three policies share the same indexed access model: forward BFS, reverse BFS, and alternating expansion according to the smaller pending queue (ties forward). Each edge delivered by an adjacency lookup costs one read, including duplicates; acquired evidence is deduplicated for verification. Both indexes are built in the demonstration; index build/storage cost is excluded. This is a stronger comparison than the uninformed global scan, but not a competitive production graph benchmark.
+
+| Edge budget | Forward proved / reachable | Reverse proved / reachable | Bidirectional proved / reachable |
+| ---: | ---: | ---: | ---: |
+| 8 | 3/72 | 3/72 | 7/72 |
+| 16 | 21/72 | 24/72 | 45/72 |
+| 32 | 52/72 | 50/72 | 72/72 |
+| 64 | 72/72 | 72/72 | 72/72 |
+
+384 matched scenarios and 5856 checks; receipts include lookup counts, repeated reads and unique evidence counts. No path is reported without verifying its directed chain against acquired evidence. The unresolved state remains distinct from non-reachability.

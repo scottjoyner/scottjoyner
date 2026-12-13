@@ -6,6 +6,7 @@
 
 - Added fixed versus adaptive graph retrieval, edge-budget accounting and independent path verification.
 - Executed 768 matched synthetic scenarios with per-scenario receipts and regression checks.
+- Added 384 balanced indexed stress comparisons across forward, reverse and bidirectional traversal.
 
 ## 2026-12-12 — Reasoning receipt verification
 

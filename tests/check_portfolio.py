@@ -113,6 +113,9 @@ def main():
     for policy in adaptive["totals"].values():
         assert policy["proved"] <= policy["reachable"]
         assert policy["proved"] + policy["unresolved"] == policy["scenarios"]
+    assert len(adaptive["balanced"]["rows"]) == 384
+    assert adaptive["balanced"]["checks"] == 5856
+    assert len(adaptive["balanced"]["totals"]) == 12
     print(f"PASS: {len(pages)} pages, {count} local references, {len(projects)} projects, 747 research records")
 if __name__ == "__main__":
     main()
