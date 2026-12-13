@@ -27,7 +27,7 @@ flowchart TD
 | AssistX | Durable task identity, allocation, execution lifecycle and recovery | [High-level design](https://github.com/scottjoyner/auto-assist/blob/main/docs/HIGH_LEVEL_DESIGN.md) |
 | auto-router | Offline model protocol normalization, admission and request forwarding | [Role and boundaries](https://github.com/scottjoyner/auto-router) |
 | auto-finetune | Authorized trace extraction, dataset preparation, training and evaluation | [Pipeline overview](https://github.com/scottjoyner/auto-finetune) |
-| agent-harness | Frozen task comparisons, evaluation artifacts and provenance | [Benchmark design](https://github.com/scottjoyner/agent-harness/blob/main/docs/REAL-TASK-BENCHMARK.md) |
+| agent-harness | Frozen task comparisons, evaluation artifacts and provenance | [Benchmark design](https://github.com/scottjoyner/agent-harness/blob/master/docs/REAL-TASK-BENCHMARK.md) |
 | lfm3-npu-tool | Experiments with compact models on CPU/NPU execution paths | [Recorded benchmarks](https://github.com/scottjoyner/lfm3-npu-tool/blob/master/BENCHMARK_RESULTS.md) |
 | clustered-compute | Heterogeneous compute provisioning templates | [Repository overview](https://github.com/scottjoyner/clustered-compute) |
 

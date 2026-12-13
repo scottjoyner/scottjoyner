@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-12",
+  "snapshot_revision": "d1f6554da65faae8819fba1d542ac2a3b54bf7d5",
+  "verification": {
+    "workflow_run": 49046756309,
+    "status": "success",
+    "revision": "d1f6554da65faae8819fba1d542ac2a3b54bf7d5",
+    "url": "https://github.com/scottjoyner/scottjoyner/actions/runs/49046756309",
+    "scope": "previous snapshot portfolio integrity CI; not a live deployment test"
+  },
+  "labs": [
+    {
+      "id": "001",
+      "title": "Vector retrieval",
+      "kind": "Recorded synthetic CPU measurements + synthetic browser experiment",
+      "page": "lab.html",
+      "coverage": "122 historical trial/group records; browser experiment separate",
+      "limit": "No production search or GPU performance claim.",
+      "artifacts": [
+        {
+          "path": "LAB.md",
+          "blob": "480254c116204715064221df9ffd0025e8d54e94",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/LAB.md"
+        },
+        {
+          "path": "docs/lab-data.js",
+          "blob": "f5b34b8fd7588c3776e2ff20c92807c900cb5f7f",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/docs/lab-data.js"
+        },
+        {
+          "path": "tests/lab.test.cjs",
+          "blob": "4fc625de911e7e59dd9bc039c3a9cb3129442e25",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/tests/lab.test.cjs"
+        }
+      ],
+      "test_command": "node tests/lab.test.cjs"
+    },
+    {
+      "id": "002",
+      "title": "Representation geometry",
+      "kind": "Recorded study + synthetic mathematical experiment",
+      "page": "geometry.html",
+      "coverage": "625 historical records from five public tables; 1,200-prompt study",
+      "limit": "No new model inference or verified manuscript authorship.",
+      "artifacts": [
+        {
+          "path": "GEOMETRY_LAB.md",
+          "blob": "5a23ae4efd39daa20a027a1fa7b1f1bd9a44d337",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/GEOMETRY_LAB.md"
+        },
+        {
+          "path": "docs/geometry-data.js",
+          "blob": "b9a21070a8adda9d16122999bd3d82e5a173f55f",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/docs/geometry-data.js"
+        },
+        {
+          "path": "tests/geometry.test.cjs",
+          "blob": "5017d2b4990f600d0a6d0076cc06e7db6290b2b1",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/tests/geometry.test.cjs"
+        }
+      ],
+      "test_command": "node tests/geometry.test.cjs"
+    },
+    {
+      "id": "003",
+      "title": "Evidence decisions",
+      "kind": "Synthetic logic",
+      "page": "graph.html",
+      "coverage": "80 scenario/policy/budget combinations; 414 sweep assertions",
+      "limit": "Conservative toy decision rules, not model reasoning accuracy.",
+      "artifacts": [
+        {
+          "path": "GRAPH_LAB.md",
+          "blob": "8afa6f710ba4b3bf103ba79231bc0370a5a75d34",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/GRAPH_LAB.md"
+        },
+        {
+          "path": "docs/graph-results.json",
+          "blob": "781c0cf9602f68ed265e6489cb7438446438edf9",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/docs/graph-results.json"
+        },
+        {
+          "path": "tests/graph.test.cjs",
+          "blob": "866ec76d046e64085b067f222f10171eac8200cc",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/tests/graph.test.cjs"
+        }
+      ],
+      "test_command": "node tests/graph.test.cjs"
+    },
+    {
+      "id": "004",
+      "title": "Resource-aware assignment",
+      "kind": "Synthetic optimization",
+      "page": "allocation.html",
+      "coverage": "192 matched scenarios; 960 sweep assertions",
+      "limit": "Static fictional tasks and nodes, not real scheduler throughput.",
+      "artifacts": [
+        {
+          "path": "ALLOCATION_LAB.md",
+          "blob": "ffa3ecca03e94d90debcac68a9610d54a8f95ae9",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/ALLOCATION_LAB.md"
+        },
+        {
+          "path": "docs/allocation-results.json",
+          "blob": "546fd96f97009cc0ec9d87b3e05ededcf27f5cc3",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/docs/allocation-results.json"
+        },
+        {
+          "path": "tests/allocation.test.cjs",
+          "blob": "7bddffef4293ed9385589a244ae87cbb53aeb5a8",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/tests/allocation.test.cjs"
+        }
+      ],
+      "test_command": "node tests/allocation.test.cjs"
+    },
+    {
+      "id": "005",
+      "title": "Verified learning from failures",
+      "kind": "Synthetic learning",
+      "page": "learning.html",
+      "coverage": "64 matched seed receipts; 512 matched-count subset runs",
+      "limit": "Ideal label oracle and simple learner, no LLM training.",
+      "artifacts": [
+        {
+          "path": "LEARNING_LAB.md",
+          "blob": "9cb66b97e71df969d614a207347d561721374cec",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/LEARNING_LAB.md"
+        },
+        {
+          "path": "docs/learning-results.json",
+          "blob": "03f3a17c0accb9b67a14e3a6ec61a3142ca83c20",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/docs/learning-results.json"
+        },
+        {
+          "path": "tests/learning.test.cjs",
+          "blob": "21459d5a590dbe6b6ca011122e6305e5efb34eb4",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/tests/learning.test.cjs"
+        }
+      ],
+      "test_command": "node tests/learning.test.cjs"
+    },
+    {
+      "id": "006",
+      "title": "Temporal association",
+      "kind": "Synthetic multimodal association",
+      "page": "temporal.html",
+      "coverage": "288 matched scenarios + 96 overlap stress scenarios",
+      "limit": "Fictional events; no real media or production accuracy.",
+      "artifacts": [
+        {
+          "path": "TEMPORAL_LAB.md",
+          "blob": "7b2e7ee606a2bf61ff96127d3d2e7c3f64f365ee",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/TEMPORAL_LAB.md"
+        },
+        {
+          "path": "docs/temporal-results.json",
+          "blob": "fb89812109f78ef676f9063cc1e829bc2e29876d",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/docs/temporal-results.json"
+        },
+        {
+          "path": "tests/temporal.test.cjs",
+          "blob": "fb61afd73611ad9f5600274e6e45233c95b8c513",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/tests/temporal.test.cjs"
+        }
+      ],
+      "test_command": "node tests/temporal.test.cjs"
+    },
+    {
+      "id": "007",
+      "title": "Receipt verification",
+      "kind": "Synthetic cryptographic and semantic fixture",
+      "page": "receipt.html",
+      "coverage": "Four committed arithmetic records, including a semantic failure",
+      "limit": "Trusted root is assumed; not signature, authorization or production identity.",
+      "artifacts": [
+        {
+          "path": "RECEIPT_LAB.md",
+          "blob": "f3148894ce1a6fab8e4bb8a7a4935d8c6a32a79e",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/RECEIPT_LAB.md"
+        },
+        {
+          "path": "docs/receipt-fixture.json",
+          "blob": "40d0712933f62d9cb985a6725b06e88cd6305005",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/docs/receipt-fixture.json"
+        },
+        {
+          "path": "tests/receipt.test.cjs",
+          "blob": "55cfd75ad13164010274037b4cb0c28a2909795e",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/tests/receipt.test.cjs"
+        }
+      ],
+      "test_command": "node tests/receipt.test.cjs"
+    },
+    {
+      "id": "008",
+      "title": "Adaptive graph reasoning",
+      "kind": "Synthetic graph traversal",
+      "page": "adaptive.html",
+      "coverage": "768 matched scenarios + 384 balanced indexed comparisons",
+      "limit": "Synthetic directed reachability, not LLM reasoning.",
+      "artifacts": [
+        {
+          "path": "ADAPTIVE_LAB.md",
+          "blob": "47d7aa6e30c15ea9a1b3754dc79966275c752cfd",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/ADAPTIVE_LAB.md"
+        },
+        {
+          "path": "docs/adaptive-results.json",
+          "blob": "39bc035a717125d9af6df0c619f1548a4f7817bc",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/docs/adaptive-results.json"
+        },
+        {
+          "path": "tests/adaptive.test.cjs",
+          "blob": "8ab17bf5103fc2d3a88a93d8780eded28626ce3f",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/tests/adaptive.test.cjs"
+        }
+      ],
+      "test_command": "node tests/adaptive.test.cjs"
+    },
+    {
+      "id": "009",
+      "title": "Native target scoring",
+      "kind": "Standalone native numerical kernel",
+      "page": "native.html",
+      "coverage": "Independent Python reference across four distributions, six vocabulary sizes and five shard widths",
+      "limit": "Standalone C kernel, not native Magnitude runtime qualification or GPU speedup.",
+      "artifacts": [
+        {
+          "path": "NATIVE_LAB.md",
+          "blob": "a13ff0ccc46874d6a8a14a21be502a202fe59318",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/NATIVE_LAB.md"
+        },
+        {
+          "path": "native/scoring.c",
+          "blob": "78e20e5f0df96282f4b60e2fa69240278afc19ca",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/native/scoring.c"
+        },
+        {
+          "path": "tests/check_native.py",
+          "blob": "d2e012c34710f9edc736cd0f5e5f9e4365c21fa6",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/tests/check_native.py"
+        }
+      ],
+      "test_command": "python3 tests/check_native.py"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AssistX",
+      "url": "https://github.com/scottjoyner/auto-assist/blob/main/docs/HIGH_LEVEL_DESIGN.md",
+      "observed_blob": "05e5efaa3b49b398cbebc14cebddc74d9b60fe2d",
+      "status": "file retrieved at displayed branch on review date; branch may advance"
+    },
+    {
+      "name": "Auto-Router",
+      "url": "https://github.com/scottjoyner/auto-router/blob/main/README.md",
+      "observed_blob": "b9ef75dcc83f53058379ed646de48245efbd7286",
+      "status": "file retrieved at displayed branch on review date; branch may advance"
+    },
+    {
+      "name": "Auto-Finetune",
+      "url": "https://github.com/scottjoyner/auto-finetune/blob/main/README.md",
+      "observed_blob": "d2b32cd93d43ac25713ff20000091aea7f2c438e",
+      "status": "file retrieved at displayed branch on review date; branch may advance"
+    },
+    {
+      "name": "Agent Harness",
+      "url": "https://github.com/scottjoyner/agent-harness/blob/master/docs/REAL-TASK-BENCHMARK.md",
+      "observed_blob": "d93d5aa05d87d6c6728584e91908cfa71bedc930",
+      "status": "file retrieved at displayed branch on review date; branch may advance"
+    },
+    {
+      "name": "LFM3 NPU Tool",
+      "url": "https://github.com/scottjoyner/lfm3-npu-tool/blob/master/BENCHMARK_RESULTS.md",
+      "observed_blob": "db447d379320efc4c21bbcd45ba345ff4996233a",
+      "status": "file retrieved at displayed branch on review date; branch may advance"
+    },
+    {
+      "name": "Clustered Compute",
+      "url": "https://github.com/scottjoyner/clustered-compute/blob/main/README.md",
+      "observed_blob": "508e7aadab7d94fcd49cb19e2f0e5a6415005046",
+      "status": "file retrieved at displayed branch on review date; branch may advance"
+    },
+    {
+      "name": "Auto-Ingest",
+      "url": "https://github.com/scottjoyner/auto-ingest/blob/main/README.md",
+      "observed_blob": "3e9614a6f21dce1b04668d59cfc699516b784a18",
+      "status": "file retrieved at displayed branch on review date; branch may advance"
+    },
+    {
+      "name": "LLM Geometry",
+      "url": "https://github.com/scottjoyner/llm-geometry/blob/main/docs/OBSERVATIONS_1200.md",
+      "observed_blob": "218d628f095683a160fcb6aba9c62d1e1f998448",
+      "status": "file retrieved at displayed branch on review date; branch may advance"
+    },
+    {
+      "name": "PhoneLog",
+      "url": "https://github.com/scottjoyner/phonelog/blob/main/README.md",
+      "observed_blob": "20331bc85c5b3aa8b14fc043e87c236be1a3952a",
+      "status": "file retrieved at displayed branch on review date; branch may advance"
+    },
+    {
+      "name": "Kipnerter",
+      "url": "https://github.com/scottjoyner/kipnerter/blob/master/README.md",
+      "observed_blob": "0fddd6efd45f2c2ab911734039b32e485ea696d1",
+      "status": "file retrieved at displayed branch on review date; branch may advance"
+    },
+    {
+      "name": "Sophia",
+      "url": "https://github.com/scottjoyner/Sophia/blob/master/README.md",
+      "observed_blob": "a0b7fc61d0f9e21c4801a19c70e8a5e312b9b571",
+      "status": "file retrieved at displayed branch on review date; branch may advance"
+    },
+    {
+      "name": "Vitrial API",
+      "url": "https://github.com/scottjoyner/vitrial-api/blob/main/README.md",
+      "observed_blob": "5ee28a53cd392b6ccb04e8b726332d45714645e3",
+      "status": "file retrieved at displayed branch on review date; branch may advance"
+    }
+  ],
+  "scope": "Laboratory snapshot artifacts are commit-pinned. Project branch links were fetched and observed blob identities recorded; these links are mutable. Counts refer to separate experiment scopes, not a combined benchmark."
+}

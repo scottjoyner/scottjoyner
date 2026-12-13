@@ -23,4 +23,4 @@ Open http://localhost:8000/graph.html. No external service or private data is ne
 
 ## Related public work
 
-[AssistX architecture](https://github.com/scottjoyner/auto-assist/blob/main/docs/HIGH_LEVEL_DESIGN.md) · [Agent Harness provenance](https://github.com/scottjoyner/agent-harness/blob/main/EVIDENCE-PROVENANCE.md) · [Research agenda](ROADMAP.md).
+[AssistX architecture](https://github.com/scottjoyner/auto-assist/blob/main/docs/HIGH_LEVEL_DESIGN.md) · [Agent Harness provenance](https://github.com/scottjoyner/agent-harness/blob/master/EVIDENCE-PROVENANCE.md) · [Research agenda](ROADMAP.md).

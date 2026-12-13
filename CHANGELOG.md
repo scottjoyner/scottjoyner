@@ -2,6 +2,12 @@
 
 [Home](README.md)
 
+## 2026-12-12 — Unified research evidence registry
+
+- Indexed nine laboratories, 27 revision-pinned artifacts and twelve directly retrieved public project source files.
+- Corrected Agent Harness and Kipnerter default-branch references in inspected portfolio documents.
+- Added offline registry consistency checks and recorded the passing prior CI snapshot. The concurrently published native measurements remain separate from the indexed snapshot.
+
 ## 2026-12-12 — Native inference scoring
 
 - Added a standalone C scoring kernel, independent Python reference and optional measured CPU microbenchmark.

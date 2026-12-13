@@ -40,7 +40,7 @@
       "category": "AI systems",
       "summary": "Controlled repository-task experiments with source-bound evaluation evidence.",
       "technologies": "Python · Evaluation",
-      "evidence": "https://github.com/scottjoyner/agent-harness/blob/main/docs/REAL-TASK-BENCHMARK.md",
+      "evidence": "https://github.com/scottjoyner/agent-harness/blob/master/docs/REAL-TASK-BENCHMARK.md",
       "relationship": "original repository (not a GitHub fork)",
       "status": "public source; deployment not attested"
     },
@@ -100,7 +100,7 @@
       "category": "Applications",
       "summary": "Application-facing web and API control-plane development.",
       "technologies": "Python · Web APIs",
-      "evidence": "https://github.com/scottjoyner/kipnerter/blob/main/README.md",
+      "evidence": "https://github.com/scottjoyner/kipnerter/blob/master/README.md",
       "relationship": "original repository (not a GitHub fork)",
       "status": "public source; deployment not attested"
     },

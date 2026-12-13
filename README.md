@@ -10,6 +10,8 @@ This is the public starting point for my work — a curated portfolio of code, t
 
 ## Start here
 
+**[Research evidence registry](EVIDENCE_REGISTRY.md)** — nine laboratories with explicit evidence classes, 27 pinned method/data/test artifacts, twelve checked project sources and a verified CI snapshot. [Web index](docs/evidence.html) · [JSON registry](docs/evidence-registry.json).
+
 **[Flagship engineering dossiers](FLAGSHIPS.md)** — inspect the concrete public source behind Magnitude receipt integration, Strata resource accounting, Agent Harness evaluation integrity and native-engine regression contracts. [Web edition](docs/flagships.html) · [Machine-readable evidence](docs/flagships.json).
 
 [**Selected public engineering contributions**](CONTRIBUTIONS.md) — revision-pinned examples of actual repository changes, including inference integration, resource accounting and evaluation reliability.

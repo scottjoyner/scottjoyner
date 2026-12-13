@@ -70,7 +70,7 @@ The initial frozen retrieval policy missed a 99% recall target on both held-out 
 
 **Trade-offs:** An experiment completing does not establish generalization or release readiness. Model comparisons require matched task fixtures, budgets, source revisions and failure accounting. No unverified accuracy improvement is claimed.
 
-[Training pipeline](https://github.com/scottjoyner/auto-finetune) · [Real-task harness](https://github.com/scottjoyner/agent-harness/blob/main/docs/REAL-TASK-BENCHMARK.md) · [Evidence provenance](https://github.com/scottjoyner/agent-harness/blob/main/EVIDENCE-PROVENANCE.md)
+[Training pipeline](https://github.com/scottjoyner/auto-finetune) · [Real-task harness](https://github.com/scottjoyner/agent-harness/blob/master/docs/REAL-TASK-BENCHMARK.md) · [Evidence provenance](https://github.com/scottjoyner/agent-harness/blob/master/EVIDENCE-PROVENANCE.md)
 
 ## 6. Location-aware multimodal knowledge graphs
 
