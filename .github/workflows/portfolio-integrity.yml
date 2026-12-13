@@ -46,3 +46,4 @@ jobs:
         run: |
           python3 tests/check_native.py --benchmark
           python3 tests/check_native_baseline.py
+          python3 tests/check_parallel_scoring.py

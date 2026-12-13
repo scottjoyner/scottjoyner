@@ -10,6 +10,8 @@ This is the public starting point for my work — a curated portfolio of code, t
 
 ## Start here
 
+**[Parallel native scoring extension](NATIVE_PARALLEL.md)** — matched OpenMP teams, 480 numerical comparisons and 270 raw timing samples, including negative scaling results.
+
 **[Research report 002 — shared native normalization](RESEARCH_REPORT_002.md)** — stronger scalar baseline, 512 reference comparisons and 12 measured configurations; sharding is not consistently faster.
 
 **[Research report 001 — resource-bounded intelligence](RESEARCH_REPORT_001.md)** — exploratory paired-seed analysis of graph retrieval, verified learning and multimodal association, with numerical kernel evidence and explicit negative results. [Analysis receipt](docs/paired-analysis.json) · [Independent replay](tests/check_paired.py). Repository-hosted draft, not peer reviewed.

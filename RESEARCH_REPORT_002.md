@@ -50,3 +50,7 @@ python3 tests/check_native_baseline.py --benchmark
 ```
 
 The receipt records the exact Git blob IDs of all three executed source files. This report is an AI-assisted repository-hosted draft; formal attribution and publication require review.
+
+## Parallel extension
+
+[Matched OpenMP teams](NATIVE_PARALLEL.md) extends the scalar comparison with parallel global and sharded reductions, raw timing samples and negative scaling evidence.

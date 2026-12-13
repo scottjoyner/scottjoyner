@@ -2,6 +2,11 @@
 
 [Home](README.md)
 
+## 2026-12-12 — Matched-thread native scoring
+
+- Added scalar OpenMP global and sharded normalization with 480 reference comparisons and 16 invalid-input checks.
+- Retained 270 raw timing samples across nine configurations; four-thread scaling was unfavorable in the measured container.
+
 ## 2026-12-12 — Stronger native scoring baseline
 
 - Added a scalar global shared-normalization comparator and independent reference tests.
