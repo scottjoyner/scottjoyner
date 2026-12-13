@@ -37,3 +37,4 @@ jobs:
           node tests/learning.test.cjs
           node tests/temporal.test.cjs
           node tests/receipt.test.cjs
+          node tests/adaptive.test.cjs

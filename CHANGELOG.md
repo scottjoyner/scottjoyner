@@ -2,6 +2,11 @@
 
 [Home](README.md)
 
+## 2026-12-12 — Adaptive graph reasoning
+
+- Added fixed versus adaptive graph retrieval, edge-budget accounting and independent path verification.
+- Executed 768 matched synthetic scenarios with per-scenario receipts and regression checks.
+
 ## 2026-12-12 — Reasoning receipt verification
 
 - Added a browser Web Crypto Merkle inclusion verifier, externally pinned fixture descriptor and separate arithmetic semantics.

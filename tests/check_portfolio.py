@@ -106,6 +106,13 @@ def main():
     assert len(receipt["records"]) == 4 and len(receipt["leaves"]) == 4
     assert re.fullmatch(r"[0-9a-f]{64}", receipt["root"])
     assert receipt["expected"].count("SEMANTIC_FAILURE") == 1
+    adaptive = json.loads((DOCS / "adaptive-results.json").read_text(encoding="utf-8"))
+    assert adaptive["kind"] == "synthetic_directed_reachability"
+    assert len(adaptive["rows"]) == 768 and adaptive["checks"] == 7680
+    assert len(adaptive["totals"]) == 16
+    for policy in adaptive["totals"].values():
+        assert policy["proved"] <= policy["reachable"]
+        assert policy["proved"] + policy["unresolved"] == policy["scenarios"]
     print(f"PASS: {len(pages)} pages, {count} local references, {len(projects)} projects, 747 research records")
 if __name__ == "__main__":
     main()
