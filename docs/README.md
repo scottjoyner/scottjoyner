@@ -43,3 +43,5 @@ Open `receipt.html` on HTTPS or localhost for the reasoning receipt verifier. Se
 Open `adaptive.html` for the bounded graph retrieval and proof experiment. See [methods](../ADAPTIVE_LAB.md).
 
 Open `native.html` for the native scoring explanation. Run `python3 tests/check_native.py --benchmark` from the repository root for native qualification and measured microbenchmarks.
+
+Open `economics.html` for the integrated budget allocation experiment. Run `node tests/economics.test.cjs` for executable qualification.

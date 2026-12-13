@@ -5,6 +5,7 @@ on:
       - 'docs/**'
       - 'tests/**'
       - 'native/**'
+      - 'research/**'
       - 'README.md'
       - '.github/workflows/portfolio-integrity.yml'
   pull_request:
@@ -12,6 +13,7 @@ on:
       - 'docs/**'
       - 'tests/**'
       - 'native/**'
+      - 'research/**'
       - 'README.md'
       - '.github/workflows/portfolio-integrity.yml'
   workflow_dispatch:
@@ -42,6 +44,7 @@ jobs:
           node tests/temporal.test.cjs
           node tests/receipt.test.cjs
           node tests/adaptive.test.cjs
+          node tests/economics.test.cjs
       - name: Qualify native CPU scoring and benchmark
         run: |
           python3 tests/check_native.py --benchmark
