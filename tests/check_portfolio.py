@@ -61,6 +61,13 @@ def main():
         for source in data["sources"]:
             assert re.fullmatch(r"[0-9a-f]{40}", source["blob"])
             assert "/" + data["source_commit"] + "/" in source["url"]
+    graph = json.loads((DOCS / "graph-results.json").read_text(encoding="utf-8"))
+    assert graph["kind"] == "synthetic_deterministic_logic"
+    assert len(graph["fixtures"]) == 7 and graph["combinations"] == 80
+    assert graph["assertions"] == 414
+    for fixture in graph["fixtures"]:
+        assert fixture["full"]["status"] == fixture["expected"]
+        assert fixture["partial"]["status"] == "UNRESOLVED"
     print(f"PASS: {len(pages)} pages, {count} local references, {len(projects)} projects, 747 research records")
 if __name__ == "__main__":
     main()

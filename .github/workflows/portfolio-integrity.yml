@@ -32,3 +32,4 @@ jobs:
         run: |
           node tests/lab.test.cjs
           node tests/geometry.test.cjs
+          node tests/graph.test.cjs
