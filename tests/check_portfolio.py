@@ -1,0 +1,66 @@
+"""Offline integrity check for the public portfolio's local website references."""
+import json
+import re
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urlsplit, unquote
+
+ROOT = Path(__file__).resolve().parents[1]
+DOCS = ROOT / "docs"
+
+class Page(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.ids = []
+        self.links = []
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if "id" in a:
+            self.ids.append(a["id"])
+        self.links.extend(a[k] for k in ("href", "src") if k in a)
+
+def read_data(name, variable):
+    text = (DOCS / name).read_text(encoding="utf-8").strip()
+    prefix = "const " + variable + " = "
+    assert text.startswith(prefix) and text.endswith(";"), name
+    return json.loads(text[len(prefix):-1])
+
+def main():
+    pages = {}
+    for path in sorted(DOCS.glob("*.html")):
+        p = Page()
+        p.feed(path.read_text(encoding="utf-8"))
+        assert len(p.ids) == len(set(p.ids)), f"{path.name}: duplicate IDs"
+        pages[path] = p
+    count = 0
+    for path, p in pages.items():
+        for link in p.links:
+            u = urlsplit(link)
+            if u.scheme or u.netloc:
+                assert u.scheme == "https", f"Unexpected URL: {link}"
+                continue
+            target = (path.parent / unquote(u.path)).resolve() if u.path else path
+            assert target.is_relative_to(DOCS), f"Outside publishing root: {link}"
+            assert target.is_file(), f"Missing {path.name}: {link}"
+            if u.fragment:
+                assert target in pages and unquote(u.fragment) in pages[target].ids, f"Missing anchor: {link}"
+            count += 1
+    catalog = json.loads((DOCS / "projects.json").read_text(encoding="utf-8"))
+    projects = catalog["projects"]
+    assert len(projects) == len({p["repository"] for p in projects})
+    index = (DOCS / "index.html").read_text(encoding="utf-8")
+    for project in projects:
+        assert project["repository"] in index and project["evidence"] in index
+    retrieval = read_data("lab-data.js", "LAB_DATA")
+    geometry = read_data("geometry-data.js", "GEOMETRY_DATA")
+    assert len(retrieval["retrieval"]) == 50 and len(retrieval["concurrency"]) == 72
+    assert len(geometry["pairs"]) == 50 and len(geometry["domains"]) == 300
+    assert len(geometry["health"]) == 25 and len(geometry["bootstrap"]) == 200 and len(geometry["permutation"]) == 50
+    for data in (retrieval, geometry):
+        assert re.fullmatch(r"[0-9a-f]{40}", data["source_commit"])
+        for source in data["sources"]:
+            assert re.fullmatch(r"[0-9a-f]{40}", source["blob"])
+            assert "/" + data["source_commit"] + "/" in source["url"]
+    print(f"PASS: {len(pages)} pages, {count} local references, {len(projects)} projects, 747 research records")
+if __name__ == "__main__":
+    main()

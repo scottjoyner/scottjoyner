@@ -1,0 +1,34 @@
+name: Portfolio integrity
+on:
+  push:
+    paths:
+      - 'docs/**'
+      - 'tests/**'
+      - 'README.md'
+      - '.github/workflows/portfolio-integrity.yml'
+  pull_request:
+    paths:
+      - 'docs/**'
+      - 'tests/**'
+      - 'README.md'
+      - '.github/workflows/portfolio-integrity.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate website and research references
+        run: python3 tests/check_portfolio.py
+      - name: Parse browser scripts
+        run: |
+          for file in docs/*.js; do node --check "$file"; done
+      - name: Run numerical regression suites
+        run: |
+          node tests/lab.test.cjs
+          node tests/geometry.test.cjs
