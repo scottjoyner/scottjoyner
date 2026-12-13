@@ -23,3 +23,16 @@ Precision is correct emitted links divided by all emitted links; positive recall
 Reproduce with `node tests/temporal.test.cjs`; browser preview via `python3 -m http.server 8000 --directory docs`, then open temporal.html.
 
 Related public repositories: [Auto-Ingest](https://github.com/scottjoyner/auto-ingest), [PhoneLog](https://github.com/scottjoyner/phonelog).
+
+## Frozen-policy overlap stress test
+
+96 new seeds (1001–1096), closer event times (1–5 units) and positions (0–9 per axis), larger noise and 25% near-event unmatched distractors. These unmatched observations can be indistinguishable from genuine observations, so perfect classification is not expected. Original fusion policy is unchanged. The added time-only abstention comparator rejects candidates outside a 7-unit time gate and nearest-time gaps below 1.05 units. This helps separate the effects of abstention and multimodal evidence, but its thresholds are not optimized for equal coverage.
+
+| Policy | Correct | Wrong | Abstained | Precision | Positive recall |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Raw nearest | 81 | 2989 | 0 | 2.64% | 3.27% |
+| Calibrated nearest | 1547 | 1523 | 0 | 50.39% | 62.51% |
+| Calibrated time + abstention | 1034 | 786 | 1250 | 56.81% | 41.78% |
+| Multimodal + abstention | 2070 | 587 | 413 | 77.91% | 83.64% |
+
+1344 checks passed. The stress fixture exposes failure modes hidden by the first fixture's distant negatives; no production accuracy claim follows.

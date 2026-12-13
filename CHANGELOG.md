@@ -6,6 +6,7 @@
 
 - Added clock calibration, two nearest-time baselines, multimodal gating and explicit abstention.
 - Executed 288 matched synthetic scenarios with per-seed receipts, label-independence checks and CI replay.
+- Added 96 new-seed overlap stress scenarios with frozen fusion thresholds and a time-only abstention comparator.
 
 ## 2026-12-12 — Verified learning from failures
 

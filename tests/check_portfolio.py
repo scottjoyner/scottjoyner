@@ -99,6 +99,8 @@ def main():
     assert temporal["kind"] == "synthetic_temporal_association"
     assert len(temporal["rows"]) == 288 and temporal["checks"] == 3744
     assert len(temporal["totals"]) == 9
+    assert len(temporal["overlap"]["rows"]) == 96
+    assert temporal["overlap"]["checks"] == 1344
     print(f"PASS: {len(pages)} pages, {count} local references, {len(projects)} projects, 747 research records")
 if __name__ == "__main__":
     main()
