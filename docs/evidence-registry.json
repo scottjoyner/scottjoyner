@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "review_date": "2026-12-12",
-  "snapshot_revision": "d1f6554da65faae8819fba1d542ac2a3b54bf7d5",
+  "snapshot_revision": "7a2597ae0ae29075251848a1c85b547076eae3f2",
   "verification": {
-    "workflow_run": 49046756309,
+    "workflow_run": 49049073037,
     "status": "success",
-    "revision": "d1f6554da65faae8819fba1d542ac2a3b54bf7d5",
-    "url": "https://github.com/scottjoyner/scottjoyner/actions/runs/49046756309",
-    "scope": "previous snapshot portfolio integrity CI; not a live deployment test"
+    "revision": "7a2597ae0ae29075251848a1c85b547076eae3f2",
+    "url": "https://github.com/scottjoyner/scottjoyner/actions/runs/49049073037",
+    "scope": "source snapshot portfolio integrity CI; not a live deployment test"
   },
   "labs": [
     {
@@ -21,17 +21,17 @@
         {
           "path": "LAB.md",
           "blob": "480254c116204715064221df9ffd0025e8d54e94",
-          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/LAB.md"
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/LAB.md"
         },
         {
           "path": "docs/lab-data.js",
           "blob": "f5b34b8fd7588c3776e2ff20c92807c900cb5f7f",
-          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/docs/lab-data.js"
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/docs/lab-data.js"
         },
         {
           "path": "tests/lab.test.cjs",
           "blob": "4fc625de911e7e59dd9bc039c3a9cb3129442e25",
-          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/tests/lab.test.cjs"
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/tests/lab.test.cjs"
         }
       ],
       "test_command": "node tests/lab.test.cjs"
@@ -47,17 +47,17 @@
         {
           "path": "GEOMETRY_LAB.md",
           "blob": "5a23ae4efd39daa20a027a1fa7b1f1bd9a44d337",
-          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/GEOMETRY_LAB.md"
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/GEOMETRY_LAB.md"
         },
         {
           "path": "docs/geometry-data.js",
           "blob": "b9a21070a8adda9d16122999bd3d82e5a173f55f",
-          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/docs/geometry-data.js"
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/docs/geometry-data.js"
         },
         {
           "path": "tests/geometry.test.cjs",
           "blob": "5017d2b4990f600d0a6d0076cc06e7db6290b2b1",
-          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/tests/geometry.test.cjs"
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/tests/geometry.test.cjs"
         }
       ],
       "test_command": "node tests/geometry.test.cjs"
@@ -72,18 +72,18 @@
       "artifacts": [
         {
           "path": "GRAPH_LAB.md",
-          "blob": "8afa6f710ba4b3bf103ba79231bc0370a5a75d34",
-          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/GRAPH_LAB.md"
+          "blob": "0b8bf3acc8daea0ab1b7a8fad5916cc27d76ec0e",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/GRAPH_LAB.md"
         },
         {
           "path": "docs/graph-results.json",
           "blob": "781c0cf9602f68ed265e6489cb7438446438edf9",
-          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/docs/graph-results.json"
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/docs/graph-results.json"
         },
         {
           "path": "tests/graph.test.cjs",
           "blob": "866ec76d046e64085b067f222f10171eac8200cc",
-          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/tests/graph.test.cjs"
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/tests/graph.test.cjs"
         }
       ],
       "test_command": "node tests/graph.test.cjs"
@@ -99,17 +99,17 @@
         {
           "path": "ALLOCATION_LAB.md",
           "blob": "ffa3ecca03e94d90debcac68a9610d54a8f95ae9",
-          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/ALLOCATION_LAB.md"
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/ALLOCATION_LAB.md"
         },
         {
           "path": "docs/allocation-results.json",
           "blob": "546fd96f97009cc0ec9d87b3e05ededcf27f5cc3",
-          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/docs/allocation-results.json"
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/docs/allocation-results.json"
         },
         {
           "path": "tests/allocation.test.cjs",
           "blob": "7bddffef4293ed9385589a244ae87cbb53aeb5a8",
-          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/tests/allocation.test.cjs"
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/tests/allocation.test.cjs"
         }
       ],
       "test_command": "node tests/allocation.test.cjs"
@@ -125,17 +125,17 @@
         {
           "path": "LEARNING_LAB.md",
           "blob": "9cb66b97e71df969d614a207347d561721374cec",
-          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/LEARNING_LAB.md"
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/LEARNING_LAB.md"
         },
         {
           "path": "docs/learning-results.json",
           "blob": "03f3a17c0accb9b67a14e3a6ec61a3142ca83c20",
-          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/docs/learning-results.json"
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/docs/learning-results.json"
         },
         {
           "path": "tests/learning.test.cjs",
           "blob": "21459d5a590dbe6b6ca011122e6305e5efb34eb4",
-          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/tests/learning.test.cjs"
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/tests/learning.test.cjs"
         }
       ],
       "test_command": "node tests/learning.test.cjs"
@@ -151,17 +151,17 @@
         {
           "path": "TEMPORAL_LAB.md",
           "blob": "7b2e7ee606a2bf61ff96127d3d2e7c3f64f365ee",
-          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/TEMPORAL_LAB.md"
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/TEMPORAL_LAB.md"
         },
         {
           "path": "docs/temporal-results.json",
           "blob": "fb89812109f78ef676f9063cc1e829bc2e29876d",
-          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/docs/temporal-results.json"
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/docs/temporal-results.json"
         },
         {
           "path": "tests/temporal.test.cjs",
           "blob": "fb61afd73611ad9f5600274e6e45233c95b8c513",
-          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/tests/temporal.test.cjs"
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/tests/temporal.test.cjs"
         }
       ],
       "test_command": "node tests/temporal.test.cjs"
@@ -177,17 +177,17 @@
         {
           "path": "RECEIPT_LAB.md",
           "blob": "f3148894ce1a6fab8e4bb8a7a4935d8c6a32a79e",
-          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/RECEIPT_LAB.md"
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/RECEIPT_LAB.md"
         },
         {
           "path": "docs/receipt-fixture.json",
           "blob": "40d0712933f62d9cb985a6725b06e88cd6305005",
-          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/docs/receipt-fixture.json"
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/docs/receipt-fixture.json"
         },
         {
           "path": "tests/receipt.test.cjs",
           "blob": "55cfd75ad13164010274037b4cb0c28a2909795e",
-          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/tests/receipt.test.cjs"
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/tests/receipt.test.cjs"
         }
       ],
       "test_command": "node tests/receipt.test.cjs"
@@ -203,17 +203,17 @@
         {
           "path": "ADAPTIVE_LAB.md",
           "blob": "47d7aa6e30c15ea9a1b3754dc79966275c752cfd",
-          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/ADAPTIVE_LAB.md"
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/ADAPTIVE_LAB.md"
         },
         {
           "path": "docs/adaptive-results.json",
           "blob": "39bc035a717125d9af6df0c619f1548a4f7817bc",
-          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/docs/adaptive-results.json"
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/docs/adaptive-results.json"
         },
         {
           "path": "tests/adaptive.test.cjs",
           "blob": "8ab17bf5103fc2d3a88a93d8780eded28626ce3f",
-          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/tests/adaptive.test.cjs"
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/tests/adaptive.test.cjs"
         }
       ],
       "test_command": "node tests/adaptive.test.cjs"
@@ -228,21 +228,47 @@
       "artifacts": [
         {
           "path": "NATIVE_LAB.md",
-          "blob": "a13ff0ccc46874d6a8a14a21be502a202fe59318",
-          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/NATIVE_LAB.md"
+          "blob": "77311fd77854f2f877241585b1f2482b2d53a299",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/NATIVE_LAB.md"
         },
         {
           "path": "native/scoring.c",
           "blob": "78e20e5f0df96282f4b60e2fa69240278afc19ca",
-          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/native/scoring.c"
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/native/scoring.c"
         },
         {
           "path": "tests/check_native.py",
           "blob": "d2e012c34710f9edc736cd0f5e5f9e4365c21fa6",
-          "url": "https://github.com/scottjoyner/scottjoyner/blob/d1f6554da65faae8819fba1d542ac2a3b54bf7d5/tests/check_native.py"
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/tests/check_native.py"
         }
       ],
       "test_command": "python3 tests/check_native.py"
+    },
+    {
+      "id": "010",
+      "title": "Verified intelligence economics",
+      "kind": "Integrated synthetic graph workload",
+      "page": "economics.html",
+      "coverage": "192 calibration graphs, 576 evaluation graphs, 288 matched batches/budgets, five policies",
+      "limit": "Logical edge costs; no production inference, monetary or wall-clock claim.",
+      "artifacts": [
+        {
+          "path": "ECONOMICS_LAB.md",
+          "blob": "f5639bd3a511ce759a3aa981bef7bd157945bfe2",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/ECONOMICS_LAB.md"
+        },
+        {
+          "path": "research/economics.cjs",
+          "blob": "f68e20a6c251f1b636cff457711404b163cae9b0",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/research/economics.cjs"
+        },
+        {
+          "path": "tests/economics.test.cjs",
+          "blob": "e7a089ce6e1e6a9ad10da65e52b7d5e9bed19ff7",
+          "url": "https://github.com/scottjoyner/scottjoyner/blob/7a2597ae0ae29075251848a1c85b547076eae3f2/tests/economics.test.cjs"
+        }
+      ],
+      "test_command": "node tests/economics.test.cjs"
     }
   ],
   "projects": [

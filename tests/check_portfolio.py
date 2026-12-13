@@ -124,8 +124,8 @@ def main():
     assert len(native["timings"]) == 8
     assert {(r["vocabulary"], r["targets"]) for r in native["timings"]} == {(n, k) for n in (32768, 262144) for k in (1, 4, 16, 32)}
     registry = json.loads((DOCS / "evidence-registry.json").read_text(encoding="utf-8"))
-    assert len(registry["labs"]) == 9 and len(registry["projects"]) == 12
-    assert len({l["id"] for l in registry["labs"]}) == 9
+    assert len(registry["labs"]) == 10 and len(registry["projects"]) == 12
+    assert len({l["id"] for l in registry["labs"]}) == 10
     assert re.fullmatch(r"[0-9a-f]{40}", registry["snapshot_revision"])
     for lab in registry["labs"]:
         assert (DOCS / lab["page"]).is_file()
@@ -136,6 +136,13 @@ def main():
             assert (ROOT / artifact["path"]).is_file()
     assert {p["url"] for p in registry["projects"]} == {p["evidence"] for p in projects}
     assert all(re.fullmatch(r"[0-9a-f]{40}", p["observed_blob"]) for p in registry["projects"])
+    economics = json.loads((DOCS / "economics-results.json").read_text(encoding="utf-8"))
+    assert economics["result"]["checks"] == 42385 and len(economics["result"]["totals"]) == 15
+    assert economics["result"]["calibrationSeeds"][1] < economics["result"]["evaluationSeeds"][0]
+    for key, row in economics["result"]["totals"].items():
+        assert row["reads"] <= row["reserved"] <= int(key.split(":")[0]) * 96
+        assert row["proved"] + row["deferred"] + row["unresolved"] == 576
+        assert row["utility"] <= row["availableUtility"]
     print(f"PASS: {len(pages)} pages, {count} local references, {len(projects)} projects, 747 research records")
 if __name__ == "__main__":
     main()

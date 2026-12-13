@@ -1,0 +1,309 @@
+{
+  "schema": 1,
+  "source_commit": "7a2597ae0ae29075251848a1c85b547076eae3f2",
+  "workflow_run": 49049073037,
+  "workflow_job": 150873490287,
+  "run_url": "https://github.com/scottjoyner/scottjoyner/actions/runs/49049073037",
+  "source_blobs": {
+    "research/economics.cjs": "f68e20a6c251f1b636cff457711404b163cae9b0",
+    "tests/economics.test.cjs": "e7a089ce6e1e6a9ad10da65e52b7d5e9bed19ff7",
+    "docs/adaptive-core.js": "aad9a34d095bd74bd5d8e8dfafa942bf3e3bca4d"
+  },
+  "result": {
+    "kind": "synthetic_budgeted_verified_graph_workload",
+    "calibrationSeeds": [
+      1201,
+      1392
+    ],
+    "evaluationSeeds": [
+      2001,
+      2576
+    ],
+    "batchSize": 6,
+    "batches": 96,
+    "budgets": [
+      48,
+      96,
+      192
+    ],
+    "calibration": [
+      {
+        "method": "defer",
+        "cap": 0,
+        "successes": 0,
+        "count": 192
+      },
+      {
+        "method": "forward",
+        "cap": 8,
+        "successes": 6,
+        "count": 192
+      },
+      {
+        "method": "reverse",
+        "cap": 8,
+        "successes": 9,
+        "count": 192
+      },
+      {
+        "method": "bidirectional",
+        "cap": 8,
+        "successes": 11,
+        "count": 192
+      },
+      {
+        "method": "forward",
+        "cap": 16,
+        "successes": 39,
+        "count": 192
+      },
+      {
+        "method": "reverse",
+        "cap": 16,
+        "successes": 35,
+        "count": 192
+      },
+      {
+        "method": "bidirectional",
+        "cap": 16,
+        "successes": 82,
+        "count": 192
+      },
+      {
+        "method": "forward",
+        "cap": 32,
+        "successes": 92,
+        "count": 192
+      },
+      {
+        "method": "reverse",
+        "cap": 32,
+        "successes": 99,
+        "count": 192
+      },
+      {
+        "method": "bidirectional",
+        "cap": 32,
+        "successes": 143,
+        "count": 192
+      },
+      {
+        "method": "forward",
+        "cap": 64,
+        "successes": 143,
+        "count": 192
+      },
+      {
+        "method": "reverse",
+        "cap": 64,
+        "successes": 143,
+        "count": 192
+      },
+      {
+        "method": "bidirectional",
+        "cap": 64,
+        "successes": 144,
+        "count": 192
+      }
+    ],
+    "totals": {
+      "48:uniform-forward": {
+        "reserved": 4608,
+        "reads": 4480,
+        "lookups": 1181,
+        "proofEdges": 48,
+        "proved": 39,
+        "utility": 106,
+        "deferred": 0,
+        "unresolved": 537,
+        "reachable": 432,
+        "availableUtility": 1286,
+        "checks": 3264
+      },
+      "48:uniform-bidirectional": {
+        "reserved": 4608,
+        "reads": 4483,
+        "lookups": 926,
+        "proofEdges": 70,
+        "proved": 50,
+        "utility": 136,
+        "deferred": 0,
+        "unresolved": 526,
+        "reachable": 432,
+        "availableUtility": 1286,
+        "checks": 3264
+      },
+      "48:uniform-calibrated": {
+        "reserved": 4608,
+        "reads": 4483,
+        "lookups": 926,
+        "proofEdges": 70,
+        "proved": 50,
+        "utility": 136,
+        "deferred": 0,
+        "unresolved": 526,
+        "reachable": 432,
+        "availableUtility": 1286,
+        "checks": 3264
+      },
+      "48:priority-first": {
+        "reserved": 4608,
+        "reads": 3127,
+        "lookups": 940,
+        "proofEdges": 298,
+        "proved": 125,
+        "utility": 552,
+        "deferred": 384,
+        "unresolved": 67,
+        "reachable": 432,
+        "availableUtility": 1286,
+        "checks": 1344
+      },
+      "48:learned-allocation": {
+        "reserved": 4608,
+        "reads": 3599,
+        "lookups": 969,
+        "proofEdges": 270,
+        "proved": 121,
+        "utility": 525,
+        "deferred": 335,
+        "unresolved": 120,
+        "reachable": 432,
+        "availableUtility": 1286,
+        "checks": 1589
+      },
+      "96:uniform-forward": {
+        "reserved": 9216,
+        "reads": 8333,
+        "lookups": 3065,
+        "proofEdges": 218,
+        "proved": 124,
+        "utility": 338,
+        "deferred": 0,
+        "unresolved": 452,
+        "reachable": 432,
+        "availableUtility": 1286,
+        "checks": 3264
+      },
+      "96:uniform-bidirectional": {
+        "reserved": 9216,
+        "reads": 7953,
+        "lookups": 1941,
+        "proofEdges": 560,
+        "proved": 271,
+        "utility": 801,
+        "deferred": 0,
+        "unresolved": 305,
+        "reachable": 432,
+        "availableUtility": 1286,
+        "checks": 3264
+      },
+      "96:uniform-calibrated": {
+        "reserved": 9216,
+        "reads": 7953,
+        "lookups": 1941,
+        "proofEdges": 560,
+        "proved": 271,
+        "utility": 801,
+        "deferred": 0,
+        "unresolved": 305,
+        "reachable": 432,
+        "availableUtility": 1286,
+        "checks": 3264
+      },
+      "96:priority-first": {
+        "reserved": 9216,
+        "reads": 3841,
+        "lookups": 1453,
+        "proofEdges": 383,
+        "proved": 152,
+        "utility": 667,
+        "deferred": 384,
+        "unresolved": 40,
+        "reachable": 432,
+        "availableUtility": 1286,
+        "checks": 1344
+      },
+      "96:learned-allocation": {
+        "reserved": 9216,
+        "reads": 6212,
+        "lookups": 2026,
+        "proofEdges": 561,
+        "proved": 236,
+        "utility": 920,
+        "deferred": 212,
+        "unresolved": 128,
+        "reachable": 432,
+        "availableUtility": 1286,
+        "checks": 2204
+      },
+      "192:uniform-forward": {
+        "reserved": 18432,
+        "reads": 12897,
+        "lookups": 5220,
+        "proofEdges": 691,
+        "proved": 316,
+        "utility": 933,
+        "deferred": 0,
+        "unresolved": 260,
+        "reachable": 432,
+        "availableUtility": 1286,
+        "checks": 3264
+      },
+      "192:uniform-bidirectional": {
+        "reserved": 18432,
+        "reads": 10962,
+        "lookups": 4078,
+        "proofEdges": 1047,
+        "proved": 430,
+        "utility": 1280,
+        "deferred": 0,
+        "unresolved": 146,
+        "reachable": 432,
+        "availableUtility": 1286,
+        "checks": 3264
+      },
+      "192:uniform-calibrated": {
+        "reserved": 18432,
+        "reads": 10962,
+        "lookups": 4078,
+        "proofEdges": 1047,
+        "proved": 430,
+        "utility": 1280,
+        "deferred": 0,
+        "unresolved": 146,
+        "reachable": 432,
+        "availableUtility": 1286,
+        "checks": 3264
+      },
+      "192:priority-first": {
+        "reserved": 18432,
+        "reads": 6570,
+        "lookups": 2798,
+        "proofEdges": 552,
+        "proved": 220,
+        "utility": 879,
+        "deferred": 288,
+        "unresolved": 68,
+        "reachable": 432,
+        "availableUtility": 1286,
+        "checks": 1824
+      },
+      "192:learned-allocation": {
+        "reserved": 18432,
+        "reads": 10962,
+        "lookups": 4078,
+        "proofEdges": 1047,
+        "proved": 430,
+        "utility": 1280,
+        "deferred": 0,
+        "unresolved": 146,
+        "reachable": 432,
+        "availableUtility": 1286,
+        "checks": 3264
+      }
+    },
+    "checks": 42385
+  },
+  "limit": "Synthetic logical edge costs, not elapsed time, monetary cost, LLM training or production serving."
+}

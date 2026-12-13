@@ -16,13 +16,13 @@ This is the public starting point for my work — a curated portfolio of code, t
 
 **[Research report 001 — resource-bounded intelligence](RESEARCH_REPORT_001.md)** — exploratory paired-seed analysis of graph retrieval, verified learning and multimodal association, with numerical kernel evidence and explicit negative results. [Analysis receipt](docs/paired-analysis.json) · [Independent replay](tests/check_paired.py). Repository-hosted draft, not peer reviewed.
 
-**[Research evidence registry](EVIDENCE_REGISTRY.md)** — nine laboratories with explicit evidence classes, 27 pinned method/data/test artifacts, twelve checked project sources and a verified CI snapshot. [Web index](docs/evidence.html) · [JSON registry](docs/evidence-registry.json).
+**[Research evidence registry](EVIDENCE_REGISTRY.md)** — ten laboratories with explicit evidence classes, 30 pinned method/data/test artifacts, twelve checked project sources and a verified CI snapshot. [Web index](docs/evidence.html) · [JSON registry](docs/evidence-registry.json).
 
 **[Flagship engineering dossiers](FLAGSHIPS.md)** — inspect the concrete public source behind Magnitude receipt integration, Strata resource accounting, Agent Harness evaluation integrity and native-engine regression contracts. [Web edition](docs/flagships.html) · [Machine-readable evidence](docs/flagships.json).
 
 [**Selected public engineering contributions**](CONTRIBUTIONS.md) — revision-pinned examples of actual repository changes, including inference integration, resource accounting and evaluation reliability.
 
-**Research Lab 010 — verified intelligence economics:** [web edition](docs/economics.html) · [integrated graph workload](research/economics.cjs) · [methods](ECONOMICS_LAB.md). Five policies share a budget, with calibration-separated planning and independently verified paths.
+**Research Lab 010 — verified intelligence economics:** [web edition](docs/economics.html) · [integrated graph workload](research/economics.cjs) · [methods](ECONOMICS_LAB.md) · [executed receipts](docs/economics-results.json). Five policies share a budget, with calibration-separated planning and independently verified paths.
 
 **Research Lab 009 — native inference scoring:** [web explanation](docs/native.html) · [native C kernel](native/scoring.c) · [independent Python qualification](tests/check_native.py) · [methods](NATIVE_LAB.md). Stable sharded full-vocabulary normalization shared across arbitrary target tokens.
 

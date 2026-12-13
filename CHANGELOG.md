@@ -5,7 +5,8 @@
 ## 2026-12-12 — Verified intelligence economics
 
 - Added an integrated graph workload with calibration-separated budget allocation, five policies, path verification and deterministic replay.
-- Preserved the native matched-thread experiment and research registry snapshot.
+- Preserved the native matched-thread experiment and refreshed the registry to ten laboratories.
+- Archived executed evaluation, including the learned policy's low-budget loss and high-budget tie.
 
 ## 2026-12-12 — Matched-thread native scoring
 
