@@ -43,4 +43,6 @@ jobs:
           node tests/receipt.test.cjs
           node tests/adaptive.test.cjs
       - name: Qualify native CPU scoring and benchmark
-        run: python3 tests/check_native.py --benchmark
+        run: |
+          python3 tests/check_native.py --benchmark
+          python3 tests/check_native_baseline.py

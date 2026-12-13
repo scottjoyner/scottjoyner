@@ -1,0 +1,118 @@
+{
+  "kind": "native_shared_normalization_comparison",
+  "date": "2026-12-12",
+  "environment": "ChatGPT isolated Linux container, x86_64; not fleet hardware; no CPU affinity or frequency control",
+  "compiler": "gcc (Debian 14.2.0-19) 14.2.0",
+  "source_blobs": {
+    "native/scoring.c": "78e20e5f0df96282f4b60e2fa69240278afc19ca",
+    "native/scoring_baseline.c": "5363748273599cddfe592ca49eff6d7475299952",
+    "tests/check_native_baseline.py": "3940d3cc16f61b9a6d9b924cb4f09a2f9e60c61b"
+  },
+  "comparisons": 512,
+  "invalid_cases": 14,
+  "max_abs_error": [
+    1.6342482922482304e-13,
+    1.6342482922482304e-13
+  ],
+  "repetitions": 21,
+  "calls_per_sample": 5,
+  "timings": [
+    {
+      "n": 32768,
+      "k": 1,
+      "shard": 256,
+      "sharded_ms": 0.2253964,
+      "global_ms": 0.19062,
+      "global_over_sharded": 0.8457100468330462
+    },
+    {
+      "n": 32768,
+      "k": 1,
+      "shard": 4096,
+      "sharded_ms": 0.1636172,
+      "global_ms": 0.160927,
+      "global_over_sharded": 0.9835579633437072
+    },
+    {
+      "n": 32768,
+      "k": 1,
+      "shard": 32768,
+      "sharded_ms": 0.1398732,
+      "global_ms": 0.1619828,
+      "global_over_sharded": 1.1580688795280296
+    },
+    {
+      "n": 32768,
+      "k": 32,
+      "shard": 256,
+      "sharded_ms": 0.376056,
+      "global_ms": 0.3650774,
+      "global_over_sharded": 0.9708059437956049
+    },
+    {
+      "n": 32768,
+      "k": 32,
+      "shard": 4096,
+      "sharded_ms": 0.2797888,
+      "global_ms": 0.1883666,
+      "global_over_sharded": 0.673245676739026
+    },
+    {
+      "n": 32768,
+      "k": 32,
+      "shard": 32768,
+      "sharded_ms": 0.173486,
+      "global_ms": 0.1589742,
+      "global_over_sharded": 0.9163517517263642
+    },
+    {
+      "n": 262144,
+      "k": 1,
+      "shard": 256,
+      "sharded_ms": 1.9458816,
+      "global_ms": 1.8842964,
+      "global_over_sharded": 0.9683510034731815
+    },
+    {
+      "n": 262144,
+      "k": 1,
+      "shard": 4096,
+      "sharded_ms": 1.7080162,
+      "global_ms": 1.9662142,
+      "global_over_sharded": 1.1511683554289474
+    },
+    {
+      "n": 262144,
+      "k": 1,
+      "shard": 262144,
+      "sharded_ms": 1.9687418,
+      "global_ms": 1.8052992,
+      "global_over_sharded": 0.9169811907280071
+    },
+    {
+      "n": 262144,
+      "k": 32,
+      "shard": 256,
+      "sharded_ms": 1.8017274,
+      "global_ms": 1.7287812,
+      "global_over_sharded": 0.9595131871780381
+    },
+    {
+      "n": 262144,
+      "k": 32,
+      "shard": 4096,
+      "sharded_ms": 1.6791942,
+      "global_ms": 1.8401656,
+      "global_over_sharded": 1.095862289186087
+    },
+    {
+      "n": 262144,
+      "k": 32,
+      "shard": 262144,
+      "sharded_ms": 1.6814418,
+      "global_ms": 1.7922172,
+      "global_over_sharded": 1.0658811979100318
+    }
+  ],
+  "limitations": "One unpinned container session; no raw sample retention; scalar C comparators only; timings descriptive and potentially noisy; not model inference or optimized SIMD/GPU comparison."
+}

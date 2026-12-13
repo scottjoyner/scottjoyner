@@ -37,3 +37,7 @@ Related public engineering: [flagship dossiers](FLAGSHIPS.md).
 | 262,144 | 32 | 1.012 | 32.268 | 31.89× |
 
 [Machine-readable runner receipt](docs/native-results.json). Single hosted CPU runner; median of nine repetitions; shared normalization vs deliberately repeated normalization on identical caller-provided logits; not full model inference or comparison with optimized log-softmax.
+
+## Stronger baseline comparison
+
+[Research report 002](RESEARCH_REPORT_002.md) compares the sharded kernel with global shared normalization. Both implementations pass numerical checks; latency is mixed. [Measurement receipt](docs/native-baseline-results.json).

@@ -2,6 +2,12 @@
 
 [Home](README.md)
 
+## 2026-12-12 — Stronger native scoring baseline
+
+- Added a scalar global shared-normalization comparator and independent reference tests.
+- Executed 512 reference comparisons, 14 invalid-input checks and 12 timing configurations in an isolated CPU container.
+- Published research report 002, including mixed performance and the limitations of the earlier repeated-normalization baseline.
+
 ## 2026-12-12 — Research report 001
 
 - Added an exploratory research synthesis and four freshly calculated paired seed comparisons with 10,000 bootstrap replicates each.
