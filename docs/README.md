@@ -31,3 +31,5 @@ Open `lab.html` in the local preview to explore recorded measurements and run a 
 Open `geometry.html` for the compact-model geometry explorer and synthetic CKA demonstration. See [methods](../GEOMETRY_LAB.md). Run `node tests/geometry.test.cjs` from the repository root for mathematical and data validation.
 
 Open `graph.html` for the provenance-aware evidence demonstration. Its synthetic fixtures are documented in [GRAPH_LAB.md](../GRAPH_LAB.md).
+
+Open `allocation.html` for the static assignment experiment. See [methods](../ALLOCATION_LAB.md).

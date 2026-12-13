@@ -82,6 +82,11 @@ def main():
             assert artifact["url"] in flagship_page
             if artifact["blob"] is not None:
                 assert re.fullmatch(r"[0-9a-f]{40}", artifact["blob"])
+    allocation = json.loads((DOCS / "allocation-results.json").read_text(encoding="utf-8"))
+    assert allocation["kind"] == "synthetic_static_assignment"
+    assert allocation["scenarios"] == 192 and allocation["checks"] == 960
+    assert allocation["totals"]["exact"]["utility"] >= allocation["totals"]["fastest"]["utility"]
+    assert allocation["totals"]["exact"]["utility"] >= allocation["totals"]["priority"]["utility"]
     print(f"PASS: {len(pages)} pages, {count} local references, {len(projects)} projects, 747 research records")
 if __name__ == "__main__":
     main()

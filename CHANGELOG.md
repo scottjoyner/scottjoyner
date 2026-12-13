@@ -2,6 +2,11 @@
 
 [Home](README.md)
 
+## 2026-12-12 — Resource-aware inference lab
+
+- Added a bounded exact assignment reference, two baselines, 192 matched synthetic scenarios and regression tests.
+- Preserved the flagship dossiers and prior laboratories.
+
 ## 2026-12-12 — Flagship engineering evidence
 
 - Added four source-pinned engineering dossiers, a web edition and a machine-readable evidence catalog.

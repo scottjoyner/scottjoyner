@@ -14,6 +14,8 @@ This is the public starting point for my work — a curated portfolio of code, t
 
 [**Selected public engineering contributions**](CONTRIBUTIONS.md) — revision-pinned examples of actual repository changes, including inference integration, resource accounting and evaluation reliability.
 
+**Research Lab 004 — resource-aware inference:** [interactive solver](docs/allocation.html) · [methodology](ALLOCATION_LAB.md) · [receipts](docs/allocation-results.json). Compare exact allocation and two baselines over 192 synthetic scenarios.
+
 **Research Lab 003 — evidence decisions:** [browser lab source](docs/graph.html) · [decision contract and tests](GRAPH_LAB.md) · [synthetic receipts](docs/graph-results.json). Seven fictional scenarios demonstrate independent-source counting, conflict, stale data, budgeted acquisition and abstention.
 
 **Research Lab 002 — representation geometry:** [interactive explorer source](docs/geometry.html) · [mathematical methods](GEOMETRY_LAB.md) · [regression tests](tests/geometry.test.cjs). Explore 625 reported records from the 1,200-prompt compact-model study, then test linear CKA invariance using a deterministic synthetic experiment.

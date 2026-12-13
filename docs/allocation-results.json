@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "kind": "synthetic_static_assignment",
+  "seeds": 64,
+  "pressure": [
+    0,
+    4,
+    8
+  ],
+  "scenarios": 192,
+  "checks": 960,
+  "improved": 163,
+  "improvedPriority": 110,
+  "totals": {
+    "fastest": {
+      "utility": 2274,
+      "count": 746
+    },
+    "priority": {
+      "utility": 2611,
+      "count": 748
+    },
+    "exact": {
+      "utility": 2851,
+      "count": 845
+    }
+  },
+  "example": {
+    "fixture": {
+      "nodes": [
+        {
+          "id": "GPU",
+          "memory": 12,
+          "slots": 2,
+          "rate": 40,
+          "skills": [
+            "general",
+            "code",
+            "reason"
+          ]
+        },
+        {
+          "id": "NPU",
+          "memory": 6,
+          "slots": 2,
+          "rate": 26,
+          "skills": [
+            "general"
+          ]
+        },
+        {
+          "id": "CPU",
+          "memory": 8,
+          "slots": 2,
+          "rate": 9,
+          "skills": [
+            "general",
+            "code",
+            "reason"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "id": "T1",
+          "skill": "general",
+          "memory": 2,
+          "tokens": 164,
+          "priority": 2
+        },
+        {
+          "id": "T2",
+          "skill": "code",
+          "memory": 2,
+          "tokens": 140,
+          "priority": 1
+        },
+        {
+          "id": "T3",
+          "skill": "reason",
+          "memory": 8,
+          "tokens": 214,
+          "priority": 3
+        },
+        {
+          "id": "T4",
+          "skill": "code",
+          "memory": 8,
+          "tokens": 167,
+          "priority": 1
+        },
+        {
+          "id": "T5",
+          "skill": "general",
+          "memory": 8,
+          "tokens": 227,
+          "priority": 5
+        },
+        {
+          "id": "T6",
+          "skill": "code",
+          "memory": 3,
+          "tokens": 159,
+          "priority": 2
+        }
+      ]
+    },
+    "fastest": {
+      "assignment": [
+        0,
+        0,
+        2,
+        -1,
+        -1,
+        -1
+      ],
+      "utility": 6,
+      "count": 3,
+      "seconds": 31.37777777777778,
+      "loads": [
+        {
+          "memory": 4,
+          "slots": 2
+        },
+        {
+          "memory": 0,
+          "slots": 0
+        },
+        {
+          "memory": 8,
+          "slots": 1
+        }
+      ]
+    },
+    "priority": {
+      "assignment": [
+        0,
+        -1,
+        2,
+        -1,
+        0,
+        -1
+      ],
+      "utility": 10,
+      "count": 3,
+      "seconds": 33.55277777777778,
+      "loads": [
+        {
+          "memory": 10,
+          "slots": 2
+        },
+        {
+          "memory": 0,
+          "slots": 0
+        },
+        {
+          "memory": 8,
+          "slots": 1
+        }
+      ]
+    },
+    "exact": {
+      "assignment": [
+        1,
+        -1,
+        2,
+        -1,
+        0,
+        0
+      ],
+      "utility": 12,
+      "count": 4,
+      "seconds": 39.735470085470084,
+      "loads": [
+        {
+          "memory": 11,
+          "slots": 2
+        },
+        {
+          "memory": 2,
+          "slots": 1
+        },
+        {
+          "memory": 8,
+          "slots": 1
+        }
+      ],
+      "leaves": 190
+    }
+  }
+}
