@@ -1,4 +1,4 @@
-# Verified Graph Research Engine 0.1.0
+# Verified Graph Research Engine 0.2.0
 
 [Portfolio](README.md) · [Research methods](ECONOMICS_LAB.md) · [Reproduce](REPRODUCE.md)
 
@@ -13,7 +13,7 @@ node engine/cli.cjs run examples/engine-request.json > receipt.json
 node engine/cli.cjs verify examples/engine-request.json receipt.json
 ```
 
-Package locally with `npm pack` and install the resulting tarball using `npm install --offline --ignore-scripts --no-audit --no-fund ./scottjoyner-verified-graph-research-0.1.0.tgz`. The local binary is `node_modules/.bin/verified-graph`. This is a private-marked npm package for local testing, not a registry release or grant of reuse rights; no license is selected.
+Package locally with `npm pack` and install the resulting tarball using `npm install --offline --ignore-scripts --no-audit --no-fund ./scottjoyner-verified-graph-research-0.2.0.tgz`. The local binary is `node_modules/.bin/verified-graph`. This is a private-marked npm package for local testing, not a registry release or grant of reuse rights; no license is selected.
 
 ## Interface
 
@@ -26,3 +26,7 @@ Verification requires the caller's original request, checks the path against acq
 ## Bounds
 
 32 tasks, 512 nodes and 4,096 edges per task, shared budget at most 2,048, priority at most 1,000, CLI input files at most 8 MiB. Index construction, synthetic calibration and verification replay are outside the logical edge budget. Unused reservations are not recycled. No network access or runtime dependencies are required. Tests check malformed requests, modified receipts, budget invariants, all five policies and command-line execution. CI also tests packing and installing the archive into a fresh directory.
+
+## Persistent topology and reusable indexes
+
+See [storage and session API](STORE.md). Version 0.2.0 supports content-addressed snapshots and bounded in-process index reuse. Prior-version receipts are verified using the original version.

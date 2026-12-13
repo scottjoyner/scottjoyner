@@ -10,9 +10,9 @@ This is the public starting point for my work — a curated portfolio of code, t
 
 ## Start here
 
-**[Verified Graph Research Engine 0.1.0](ENGINE.md)** — a local, dependency-free package with calibrated batch planning, bounded graph retrieval and replay-verified receipts. [Example request](examples/engine-request.json) · [Implementation](engine/index.cjs).
+**[Verified Graph Research Engine 0.2.0](ENGINE.md)** — a local, dependency-free package with calibrated batch planning, bounded graph retrieval and replay-verified receipts. [Example request](examples/engine-request.json) · [Implementation](engine/index.cjs) · [Persistent graph snapshots](STORE.md).
 
-**[Reproduce the portfolio](REPRODUCE.md)** — one command executes 16 qualification suites and produces a structured report with source revision, outcome and output digests. [Runner](research/qualify.py) · [Manifest](research/qualification.json).
+**[Reproduce the portfolio](REPRODUCE.md)** — one command executes 17 qualification suites and produces a structured report with source revision, outcome and output digests. [Runner](research/qualify.py) · [Manifest](research/qualification.json).
 
 **[Native precision-budget study](NATIVE_PRECISION.md)** — 80 synthetic fixtures distinguish input rounding from accumulation error; compensated FP32 met the 1e-7 budget in all observed fixtures.
 

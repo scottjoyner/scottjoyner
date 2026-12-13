@@ -2,6 +2,11 @@
 
 [Home](README.md)
 
+## 2026-12-12 — Graph engine 0.2.0
+
+- Added immutable content-addressed topology snapshots, restart reload and bounded reusable adjacency indexes.
+- Added stored-request CLI, snapshot validation, cache parity and corruption rejection tests.
+
 ## 2026-12-12 — Integrated graph research engine
 
 - Added local package 0.1.0, stable request/receipt interface, CLI, bounded execution and deterministic verification.

@@ -128,6 +128,14 @@
       "args": [
         "tests/engine.test.cjs"
       ]
+    },
+    {
+      "id": "store",
+      "category": "persistent graph snapshots and reusable indexes",
+      "program": "node",
+      "args": [
+        "tests/store.test.cjs"
+      ]
     }
   ],
   "scope": "Fixed repository-local commands; no inference endpoints, external data or runtime downloads. Native tests may execute local CPU microbenchmarks."

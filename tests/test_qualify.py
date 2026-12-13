@@ -12,7 +12,7 @@ class QualificationTests(unittest.TestCase):
     def test_manifest(self):
         import json
         entries=q.validate_manifest(json.loads(q.MANIFEST.read_bytes()))
-        self.assertEqual(len(entries),16)
+        self.assertEqual(len(entries),17)
     def test_reject_path(self):
         with self.assertRaises(ValueError):
             q.validate_manifest({"schema":1,"suites":[{"id":"bad","program":"python3","args":["../x"]}]})

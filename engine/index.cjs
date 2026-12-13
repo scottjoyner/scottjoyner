@@ -1,9 +1,9 @@
 "use strict";
 const {createHash}=require("node:crypto");
 const {isDeepStrictEqual}=require("node:util");
-const {indexedSolve,verifyProof}=require("../docs/adaptive-core.js");
+const {indexedSolve,verifyProof,prepareIndexedGraph}=require("../docs/adaptive-core.js");
 const {calibration,plan,POLICIES}=require("../research/economics.cjs");
-const VERSION="0.1.0";
+const VERSION="0.2.0";
 const LIMITS=Object.freeze({tasks:32,nodes:512,edges:4096,budget:2048,priority:1000});
 const id=x=>typeof x==="string"&&/^[A-Za-z0-9_.:-]{1,80}$/.test(x);
 const int=(x,min,max)=>Number.isInteger(x)&&x>=min&&x<=max;
@@ -31,14 +31,14 @@ function prior(){
   if(!cachedCalibration)cachedCalibration=calibration();
   return cachedCalibration;
 }
-function run(request){
+function runInternal(request,solver=indexedSolve){
   const x=normalizeRequest(request),table=prior();
   const choices=plan(x.tasks.map(({id,priority})=>({id,priority})),x.budget,x.policy,table);
   const metrics={reserved:0,reads:0,lookups:0,proved:0,unresolved:0,deferred:0,utility:0};
   const receipts=x.tasks.map((t,i)=>{
     const o=choices[i];metrics.reserved+=o.cap;
     let r={status:"DEFERRED",reads:0,lookups:0,proof:null,acquired:[]};
-    if(o.cap)r=indexedSolve(t.graph,o.cap,o.method);
+    if(o.cap)r=solver(t.graph,o.cap,o.method);
     const set=new Set(r.acquired),edges=t.graph.edges.filter(e=>set.has(e.id));
     if(r.reads>o.cap||set.size!==r.acquired.length||edges.length!==set.size||set.size>r.reads)throw Error("evidence accounting");
     if(r.status==="PROVED"){
@@ -55,7 +55,7 @@ function run(request){
 }
 /* Independent directed-chain check plus deterministic replay of the entire execution.
    The caller supplies the trusted request; receipt digests alone provide no authentication. */
-function verify(request,receipt){
+function verifyInternal(request,receipt,solver=indexedSolve){
   try{
     const x=normalizeRequest(request);
     if(!receipt||receipt.requestSha256!==digest(x)||!Array.isArray(receipt.receipts)||receipt.receipts.length!==x.tasks.length)return {valid:false,reason:"REQUEST_OR_RECEIPT_MISMATCH"};
@@ -66,7 +66,26 @@ function verify(request,receipt){
       if(set.size!==r.acquired.length||edges.length!==set.size)return {valid:false,reason:"UNKNOWN_OR_DUPLICATE_EVIDENCE"};
       if(r.status==="PROVED"&&!verifyProof(edges,task.graph.source,task.graph.target,r.proof))return {valid:false,reason:"INVALID_PATH"};
     }
-    return isDeepStrictEqual(run(x),receipt)?{valid:true,reason:"MATCHED_REPLAY"}:{valid:false,reason:"REPLAY_MISMATCH"};
+    return isDeepStrictEqual(runInternal(x,solver),receipt)?{valid:true,reason:"MATCHED_REPLAY"}:{valid:false,reason:"REPLAY_MISMATCH"};
   }catch{return {valid:false,reason:"INVALID_INPUT"};}
 }
-module.exports={VERSION,LIMITS,normalizeRequest,run,verify};
+function run(request){return runInternal(request);}
+function verify(request,receipt){return verifyInternal(request,receipt);}
+function createSession(maxEntries=16){
+  if(!int(maxEntries,1,64))throw Error("invalid cache capacity");
+  const cache=new Map();
+  let builds=0,hits=0,evictions=0;
+  function solver(g,budget,policy){
+    const key=digest({nodes:g.nodes,edges:g.edges});
+    let prepared=cache.get(key);
+    if(prepared){hits++;cache.delete(key);}
+    else{
+      builds++;prepared=prepareIndexedGraph(g.edges);
+      if(cache.size===maxEntries){cache.delete(cache.keys().next().value);evictions++;}
+    }
+    cache.set(key,prepared);
+    return prepared(g,budget,policy);
+  }
+  return Object.freeze({run:request=>runInternal(request,solver),verify:(request,receipt)=>verifyInternal(request,receipt,solver),stats:()=>({builds,hits,evictions,entries:cache.size,capacity:maxEntries})});
+}
+module.exports={VERSION,LIMITS,normalizeGraph,normalizeRequest,run,verify,createSession};

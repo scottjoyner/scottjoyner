@@ -9,7 +9,7 @@ python3 research/qualify.py --list
 python3 research/qualify.py --output qualification.json
 ```
 
-The runner invokes 16 explicit repository-local suites, including ten Node regression programs and six Python checks. Each process gets a bounded timeout (120 seconds by default). Failures and blocked processes produce a nonzero overall exit status; there is no silent skipping. A structured receipt records the revision, tracked-file cleanliness, manifest SHA-256, platform, individual command outcomes, elapsed time and output digests with bounded diagnostic tails. The report is not a signed attestation or comprehensive dependency lock.
+The runner invokes 17 explicit repository-local suites, including eleven Node regression programs and six Python checks. Each process gets a bounded timeout (120 seconds by default). Failures and blocked processes produce a nonzero overall exit status; there is no silent skipping. A structured receipt records the revision, tracked-file cleanliness, manifest SHA-256, platform, individual command outcomes, elapsed time and output digests with bounded diagnostic tails. The report is not a signed attestation or comprehensive dependency lock.
 
 To reproduce only a selected component:
 
