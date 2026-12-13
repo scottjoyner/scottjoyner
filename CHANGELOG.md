@@ -6,6 +6,7 @@
 
 - Added local package 0.1.0, stable request/receipt interface, CLI, bounded execution and deterministic verification.
 - Extended qualification to 16 suites and added offline package installation smoke testing.
+- Fixed a CLI test harness encoding-options error detected by the initial CI run; included the engine regression test in the local archive.
 
 ## 2026-12-12 — Unified qualification entry point
 

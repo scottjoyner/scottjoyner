@@ -32,7 +32,7 @@ try{
   const out=cp.execFileSync(process.execPath,[cli,"run",request]);
   fs.writeFileSync(output,out);
   check(()=>assert.deepEqual(JSON.parse(out),receipt));
-  check(()=>assert.equal(JSON.parse(cp.execFileSync(process.execPath,[cli,"verify",request,output],"utf8")).valid,true));
+  check(()=>assert.equal(JSON.parse(cp.execFileSync(process.execPath,[cli,"verify",request,output],{encoding:"utf8"})).valid,true));
   const bad=copy(receipt);bad.metrics.utility=999;fs.writeFileSync(output,JSON.stringify(bad));
   check(()=>assert.equal(cp.spawnSync(process.execPath,[cli,"verify",request,output]).status,1));
   check(()=>assert.equal(cp.spawnSync(process.execPath,[cli,"run",path.join(tmp,"missing")]).status,2));

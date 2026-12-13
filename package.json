@@ -15,7 +15,8 @@
     "examples/engine-request.json",
     "docs/adaptive-core.js",
     "research/economics.cjs",
-    "ENGINE.md"
+    "ENGINE.md",
+    "tests/engine.test.cjs"
   ],
   "scripts": {
     "test": "node tests/engine.test.cjs"
