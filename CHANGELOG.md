@@ -6,6 +6,7 @@
 
 - Added a standalone C scoring kernel, independent Python reference and optional measured CPU microbenchmark.
 - Added a web explanation and CI qualification for stable full-vocabulary scoring.
+- Archived actual successful hosted CPU measurements with the source revision and run identity.
 
 ## 2026-12-12 — Adaptive graph reasoning
 

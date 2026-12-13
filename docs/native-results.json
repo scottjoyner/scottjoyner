@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "source_commit": "d1f6554da65faae8819fba1d542ac2a3b54bf7d5",
+  "workflow_run": 49046756309,
+  "workflow_job": 150865921457,
+  "run_url": "https://github.com/scottjoyner/scottjoyner/actions/runs/49046756309",
+  "source_blobs": {
+    "native/scoring.c": "78e20e5f0df96282f4b60e2fa69240278afc19ca",
+    "tests/check_native.py": "d2e012c34710f9edc736cd0f5e5f9e4365c21fa6"
+  },
+  "kind": "native_cpu_full_vocabulary_scoring",
+  "qualification": {
+    "comparisons": 480,
+    "invalid_cases": 7,
+    "max_abs_error": 1.6342482922482304e-13,
+    "max_vocabulary": 262144
+  },
+  "timings": [
+    {
+      "batch_median_ms": 0.1262,
+      "normalization_pass_ratio": 1,
+      "observed_ratio": 0.9974564183835181,
+      "repeated_median_ms": 0.125879,
+      "targets": 1,
+      "vocabulary": 32768
+    },
+    {
+      "batch_median_ms": 0.12612,
+      "normalization_pass_ratio": 4,
+      "observed_ratio": 4.015556612749761,
+      "repeated_median_ms": 0.506442,
+      "targets": 4,
+      "vocabulary": 32768
+    },
+    {
+      "batch_median_ms": 0.12622,
+      "normalization_pass_ratio": 16,
+      "observed_ratio": 15.986016479163368,
+      "repeated_median_ms": 2.017755,
+      "targets": 16,
+      "vocabulary": 32768
+    },
+    {
+      "batch_median_ms": 0.126961,
+      "normalization_pass_ratio": 32,
+      "observed_ratio": 31.71096635974827,
+      "repeated_median_ms": 4.026056,
+      "targets": 32,
+      "vocabulary": 32768
+    },
+    {
+      "batch_median_ms": 1.008918,
+      "normalization_pass_ratio": 1,
+      "observed_ratio": 1.0015085467798177,
+      "repeated_median_ms": 1.01044,
+      "targets": 1,
+      "vocabulary": 262144
+    },
+    {
+      "batch_median_ms": 1.008757,
+      "normalization_pass_ratio": 4,
+      "observed_ratio": 3.9952158944126293,
+      "repeated_median_ms": 4.030202,
+      "targets": 4,
+      "vocabulary": 262144
+    },
+    {
+      "batch_median_ms": 1.011872,
+      "normalization_pass_ratio": 16,
+      "observed_ratio": 15.953312276651591,
+      "repeated_median_ms": 16.14271,
+      "targets": 16,
+      "vocabulary": 262144
+    },
+    {
+      "batch_median_ms": 1.011942,
+      "normalization_pass_ratio": 32,
+      "observed_ratio": 31.887237608479538,
+      "repeated_median_ms": 32.268035,
+      "targets": 32,
+      "vocabulary": 262144
+    }
+  ],
+  "limitations": "Single hosted CPU runner; median of nine repetitions; shared normalization vs deliberately repeated normalization on identical caller-provided logits; not full model inference or comparison with optimized log-softmax."
+}

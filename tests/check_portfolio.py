@@ -116,6 +116,13 @@ def main():
     assert len(adaptive["balanced"]["rows"]) == 384
     assert adaptive["balanced"]["checks"] == 5856
     assert len(adaptive["balanced"]["totals"]) == 12
+    native = json.loads((DOCS / "native-results.json").read_text(encoding="utf-8"))
+    assert native["kind"] == "native_cpu_full_vocabulary_scoring"
+    assert native["qualification"]["comparisons"] == 480
+    assert native["qualification"]["invalid_cases"] == 7
+    assert native["qualification"]["max_abs_error"] <= 1e-9
+    assert len(native["timings"]) == 8
+    assert {(r["vocabulary"], r["targets"]) for r in native["timings"]} == {(n, k) for n in (32768, 262144) for k in (1, 4, 16, 32)}
     print(f"PASS: {len(pages)} pages, {count} local references, {len(projects)} projects, 747 research records")
 if __name__ == "__main__":
     main()
